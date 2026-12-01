@@ -1,0 +1,77 @@
+2026-12-01 12:42:06 | INFO     | __main__ | Attempting to load raw CSV from 'C:\Users\ASUS\Desktop\ML-AI\Module33_CapstoneProject\Instructions&Data\Metro_Interstate_Traffic_Volume.csv'
+2026-12-01 12:42:06 | INFO     | __main__ | Successfully loaded 'C:\Users\ASUS\Desktop\ML-AI\Module33_CapstoneProject\Instructions&Data\Metro_Interstate_Traffic_Volume.csv' with 48204 rows and 9 columns
+2026-12-01 12:42:06 | INFO     | __main__ | Step 1 complete. DataFrame shape: (48204, 9)
+2026-12-01 12:42:26 | INFO     | __main__ | Attempting to load raw CSV from 'C:\Users\ASUS\Desktop\ML-AI\Module33_CapstoneProject\Instructions&Data\Metro_Interstate_Traffic_Volume.csv'
+2026-12-01 12:42:26 | INFO     | __main__ | Successfully loaded 'C:\Users\ASUS\Desktop\ML-AI\Module33_CapstoneProject\Instructions&Data\Metro_Interstate_Traffic_Volume.csv' with 48204 rows and 9 columns
+2026-12-01 12:42:26 | INFO     | __main__ | Step 1 complete. DataFrame shape: (48204, 9)
+2026-12-01 13:37:48 | INFO     | traffic_pipeline | Loading raw CSV from: C:\Users\ASUS\Desktop\ML-AI\Module33_CapstoneProject\Instructions&Data\Metro_Interstate_Traffic_Volume.csv
+2026-12-01 13:37:48 | INFO     | traffic_pipeline | Loaded CSV successfully: 48204 rows, 9 columns
+2026-12-01 13:39:34 | INFO     | traffic_pipeline | Starting Step 2: data cleaning and preparation on 48204 rows
+2026-12-01 13:39:34 | INFO     | traffic_pipeline | Null/NaN count in 'holiday': 48143
+2026-12-01 13:39:34 | WARNING  | traffic_pipeline | Impossible 'temp' (<= 0 K) found: 10 rows -> set to NaN
+2026-12-01 13:39:34 | WARNING  | traffic_pipeline | Impossible 'rain_1h' (< 0 or > 9000 mm) found: 1 rows -> set to NaN
+2026-12-01 13:39:34 | INFO     | traffic_pipeline | Finished Step 2 data preparation. Shape: (48204, 9)
+2026-12-01 13:46:40 | INFO     | traffic_pipeline | Starting Cell 4: imputing IQR outliers with median and fixing NaNs on 48204 rows
+2026-12-01 13:46:40 | INFO     | traffic_pipeline | Fixed 10 NaNs in numeric column 'temp' using median (282.4600)
+2026-12-01 13:46:40 | INFO     | traffic_pipeline | Fixed 1 NaNs in numeric column 'rain_1h' using median (0.0000)
+2026-12-01 13:46:40 | INFO     | traffic_pipeline | Finished Cell 4. Shape: (48204, 9) | Remaining nulls (excl. date_time): {'holiday': 0, 'temp': 0, 'rain_1h': 0, 'snow_1h': 0, 'clouds_all': 0, 'weather_main': 0, 'weather_description': 0, 'traffic_volume': 0}
+2026-12-01 13:50:02 | INFO     | traffic_pipeline | Starting next step: standardizing categories, validating date_time, and deduplicating 48204 rows
+2026-12-01 13:50:02 | INFO     | traffic_pipeline | Standardized 'holiday' values. Unique count: 12
+2026-12-01 13:50:02 | INFO     | traffic_pipeline | Standardized 'weather_main' values. Unique count: 11
+2026-12-01 13:50:02 | INFO     | traffic_pipeline | Standardized 'weather_description' values. Unique count: 37
+2026-12-01 13:50:02 | INFO     | traffic_pipeline | Validated 'date_time' range: 2012-10-02 09:00:00 to 2018-09-30 23:00:00
+2026-12-01 13:50:02 | WARNING  | traffic_pipeline | Identified 17 exact duplicate rows; removing duplicates (keeping first occurrence)
+2026-12-01 13:50:02 | INFO     | traffic_pipeline | Note: 7612 rows have repeated 'date_time' timestamps (e.g., multiple weather labels in the same hour)
+2026-12-01 13:50:02 | INFO     | traffic_pipeline | Completed step. Rows: 48204 -> 48187 | Final shape: (48187, 9)
+2026-12-01 13:54:36 | INFO     | __main__ | Starting data loading from path: C:\Users\ASUS\Desktop\ML-AI\Module33_CapstoneProject\Instructions&Data\Metro_Interstate_Traffic_Volume.csv
+2026-12-01 13:54:36 | INFO     | __main__ | Successfully loaded raw CSV: 48204 rows and 9 columns
+2026-12-01 13:55:32 | INFO     | __main__ | Starting Step 2: data cleaning and preparation on 48204 rows
+2026-12-01 13:55:32 | INFO     | __main__ | Null/NaN count in 'holiday': 48143
+2026-12-01 13:55:32 | WARNING  | __main__ | Impossible 'temp' (<= 0 K) found: 10 rows -> set to NaN
+2026-12-01 13:55:32 | WARNING  | __main__ | Impossible 'rain_1h' (< 0 or > 9000 mm) found: 1 rows -> set to NaN
+2026-12-01 13:55:32 | INFO     | __main__ | Finished Step 2 data preparation. Shape: (48204, 9)
+2026-12-01 13:55:35 | INFO     | __main__ | Starting Cell 4: imputing IQR outliers with median and fixing NaNs on 48204 rows
+2026-12-01 13:55:35 | INFO     | __main__ | Fixed 10 NaNs in numeric column 'temp' using median (282.4600)
+2026-12-01 13:55:35 | INFO     | __main__ | Fixed 1 NaNs in numeric column 'rain_1h' using median (0.0000)
+2026-12-01 13:55:35 | INFO     | __main__ | Finished Cell 4. Shape: (48204, 9) | Remaining nulls (excl. date_time): {'holiday': 0, 'temp': 0, 'rain_1h': 0, 'snow_1h': 0, 'clouds_all': 0, 'weather_main': 0, 'weather_description': 0, 'traffic_volume': 0}
+2026-12-01 13:57:35 | INFO     | __main__ | Starting data loading from path: C:\Users\ASUS\Desktop\ML-AI\Module33_CapstoneProject\Instructions&Data\Metro_Interstate_Traffic_Volume.csv
+2026-12-01 13:57:35 | INFO     | __main__ | Successfully loaded raw CSV: 48204 rows and 9 columns
+2026-12-01 13:57:35 | INFO     | __main__ | Starting Step 2: data cleaning and preparation on 48204 rows
+2026-12-01 13:57:35 | INFO     | __main__ | Null/NaN count in 'holiday': 48143
+2026-12-01 13:57:35 | WARNING  | __main__ | Impossible 'temp' (<= 0 K) found: 10 rows -> set to NaN
+2026-12-01 13:57:35 | WARNING  | __main__ | Impossible 'rain_1h' (< 0 or > 9000 mm) found: 1 rows -> set to NaN
+2026-12-01 13:57:35 | INFO     | __main__ | Finished Step 2 data preparation. Shape: (48204, 9)
+2026-12-01 14:00:35 | INFO     | __main__ | Starting monthly outlier and NaN imputation on 48204 rows
+2026-12-01 14:00:35 | WARNING  | __main__ | Imputed 249 IQR outliers in 'temp' using monthly median (reason: values outside monthly 1.5*IQR bounds)
+2026-12-01 14:00:35 | WARNING  | __main__ | Imputed 10 NaN values in 'temp' using monthly median (reason: missing or invalid sensor values converted to NaN)
+2026-12-01 14:00:35 | WARNING  | __main__ | Imputed 1 NaN values in 'rain_1h' using monthly median (reason: missing or invalid sensor values converted to NaN)
+2026-12-01 14:00:35 | INFO     | __main__ | Completed monthly imputation. Resulting shape: (48204, 9)
+2026-12-01 14:01:13 | INFO     | __main__ | Starting next step: standardizing categories, validating date_time, and deduplicating 48204 rows
+2026-12-01 14:01:13 | INFO     | __main__ | Standardized 'holiday' values. Unique count: 12
+2026-12-01 14:01:13 | INFO     | __main__ | Standardized 'weather_main' values. Unique count: 11
+2026-12-01 14:01:13 | INFO     | __main__ | Standardized 'weather_description' values. Unique count: 37
+2026-12-01 14:01:13 | INFO     | __main__ | Validated 'date_time' range: 2012-10-02 09:00:00 to 2018-09-30 23:00:00
+2026-12-01 14:01:13 | WARNING  | __main__ | Identified 17 exact duplicate rows; removing duplicates (keeping first occurrence)
+2026-12-01 14:01:13 | INFO     | __main__ | Note: 7612 rows have repeated 'date_time' timestamps (e.g., multiple weather labels in the same hour)
+2026-12-01 14:01:13 | INFO     | __main__ | Completed step. Rows: 48204 -> 48187 | Final shape: (48187, 9)
+2026-12-01 14:17:30 | INFO     | __main__ | Starting CSV export of 48187 rows and 9 columns
+2026-12-01 14:17:30 | INFO     | __main__ | Successfully exported cleaned CSV to 'C:\Users\ASUS\NUS Notebooks\M33_CapstoneProject\data\Traffic_Volume_Cleaned.csv' (48187 rows, 9 columns)
+2026-12-01 15:10:19 | INFO     | __main__ | Starting time feature engineering on 48187 rows and 9 columns
+2026-12-01 15:10:19 | INFO     | __main__ | Completed time feature engineering. Output shape: (48187, 16)
+2026-12-01 15:25:21 | INFO     | __main__ | Before weather feature engineering: 48187 rows and 16 columns
+2026-12-01 15:25:21 | INFO     | __main__ | After weather feature engineering: 48187 rows and 33 columns
+2026-12-01 15:25:57 | INFO     | __main__ | Before weather feature engineering: 48187 rows and 16 columns
+2026-12-01 15:25:57 | INFO     | __main__ | After weather feature engineering: 48187 rows and 34 columns
+2026-12-01 15:41:20 | INFO     | __main__ | Before normalization feature engineering: 48187 rows and 34 columns
+2026-12-01 15:41:21 | INFO     | __main__ | After normalization feature engineering: 48187 rows and 41 columns
+2026-12-01 15:49:01 | INFO     | __main__ | Before congestion category creation: 48187 rows and 41 columns
+2026-12-01 15:49:01 | INFO     | __main__ | After congestion category creation: 48187 rows and 43 columns
+2026-12-01 16:15:43 | INFO     | __main__ | AFTER ML feature engineering pipeline: 48187 rows and 41 columns (target/tier=congestion_4tier)
+2026-12-01 16:19:08 | INFO     | __main__ | Logging ML training-ready dataset before CSV export: 48187 rows and 41 columns
+2026-12-01 16:19:09 | INFO     | __main__ | Successfully exported ML training-ready CSV to 'Data\Traffic_Volume_MLTraining_Ready.csv' (48187 rows, 41 columns)
+2026-12-01 20:28:24,771 | INFO     | traffic_query_app | Loaded 'C:\Users\ASUS\NUS Notebooks\M33_CapstoneProject\data\Traffic_Volume_MLTraining_Ready.csv' -> shape=(48187, 41)
+2026-12-01 20:30:16,471 | INFO     | traffic_query_app | Command A invoked | args: date='06/01/2013', hour='8'
+2026-12-01 20:30:16,473 | INFO     | traffic_query_app | Command A invoked | args: date='06/01/2013', hour='8'
+2026-12-01 20:30:16,527 | INFO     | traffic_query_app | Command A completed | date=2013-01-06, hour=8, matches=1
+2026-12-01 20:30:16,528 | ERROR    | traffic_query_app | Command A failed validation: Invalid date '31/02/2015' (expected dd/mm/yyyy)
+2026-12-01 20:37:50 | INFO     | traffic_viz | Loaded engineered dataset from 'data\Traffic_Volume_MLTraining_Ready.csv': 48187 rows and 41 columns
