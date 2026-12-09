@@ -1,0 +1,28 @@
+{
+  "summaries": {
+    "RS1": {
+      "model": "RS1 (Baseline Forward t..t+3h)",
+      "locked_cases_count": 7,
+      "common_sense_no_slower_alt_pct": 100.0,
+      "slower_alt_violations": 0,
+      "mean_friction_score": 0.2959,
+      "mean_travel_time_min": 22.56,
+      "decision_counts": {
+        "CAUTION": 5,
+        "GO": 2
+      }
+    },
+    "RS2": {
+      "model": "RS2 (RS_engine_v3 Clear/Clouds Fix)",
+      "locked_cases_count": 7,
+      "common_sense_no_slower_alt_pct": 100.0,
+      "slower_alt_violations": 0,
+      "mean_friction_score": 0.2959,
+      "mean_travel_time_min": 22.56,
+      "decision_counts": {
+        "CAUTION": 5,
+        "GO": 2
+      }
+    }
+  }
+}

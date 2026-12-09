@@ -1,0 +1,97 @@
+{
+  "query_datetime": "2028-02-05 08:00",
+  "A_estimated_travel_time_min": 20.46,
+  "B_weather_top3": [
+    {
+      "label": "Clear",
+      "probability_pct": 72.68
+    },
+    {
+      "label": "Clouds",
+      "probability_pct": 17.58
+    },
+    {
+      "label": "Haze",
+      "probability_pct": 3.74
+    }
+  ],
+  "C_congestion_top3": [
+    {
+      "label": "Severe",
+      "probability_pct": 42.96
+    },
+    {
+      "label": "Free-Flow",
+      "probability_pct": 27.97
+    },
+    {
+      "label": "Moderate",
+      "probability_pct": 21.38
+    }
+  ],
+  "D_recommended_action": "Go. It\u2019s a good window to travel. But if you leave 1 hour earlier at 0700, the chance of severe congestion falls from 43.0% to 6.2%.",
+  "decision_metadata": {
+    "decision_code": "GO",
+    "requested_friction_score": 0.207,
+    "no_go_reason": "",
+    "recommended_alternative": null,
+    "go_tip_alternative": {
+      "datetime": "2028-02-05 07:00",
+      "hour_str": "0700",
+      "offset_hours": -1,
+      "estimated_travel_time_min": 25.19,
+      "weather_top3": [
+        {
+          "label": "Clear",
+          "probability_pct": 79.56
+        },
+        {
+          "label": "Clouds",
+          "probability_pct": 13.88
+        },
+        {
+          "label": "Mist",
+          "probability_pct": 3.23
+        }
+      ],
+      "congestion_top3": [
+        {
+          "label": "Free-Flow",
+          "probability_pct": 65.79
+        },
+        {
+          "label": "Moderate",
+          "probability_pct": 27.31
+        },
+        {
+          "label": "Severe",
+          "probability_pct": 6.2
+        }
+      ],
+      "weather_probs_full": {
+        "Clear": 0.7955893874168396,
+        "Clouds": 0.13881514966487885,
+        "Drizzle": 0.0019150639418512583,
+        "Fog": 0.0020988164469599724,
+        "Haze": 0.01594032347202301,
+        "Mist": 0.03230530768632889,
+        "Rain": 0.006896028760820627,
+        "Smoke": 1.2006596989522222e-05,
+        "Snow": 0.0056971535086631775,
+        "Squall": 4.64285330963321e-05,
+        "Thunderstorm": 0.0006844024173915386
+      },
+      "congestion_probs_full": {
+        "Free-Flow": 0.6578540802001953,
+        "Heavy": 0.007074047811329365,
+        "Moderate": 0.2731109857559204,
+        "Severe": 0.061960868537425995
+      },
+      "friction_score": 0.1264,
+      "is_no_go": false,
+      "no_go_reason": "",
+      "severe_prob": 0.061960868537425995,
+      "high_cong_prob": 0.06903491634875536
+    }
+  }
+}

@@ -1,0 +1,292 @@
+{
+  "locked": true,
+  "shap_version": "RS6_shap_v1",
+  "engine_version": "RS6_engine_v2",
+  "backend": "shap.Explainer",
+  "feature_names": [
+    "travel_time_min",
+    "cong_Free-Flow",
+    "cong_Heavy",
+    "cong_Moderate",
+    "cong_Severe",
+    "weath_Clear",
+    "weath_Clouds",
+    "weath_Drizzle",
+    "weath_Fog",
+    "weath_Haze",
+    "weath_Mist",
+    "weath_Rain",
+    "weath_Smoke",
+    "weath_Snow",
+    "weath_Squall",
+    "weath_Thunderstorm"
+  ],
+  "shap_values_matrix": [
+    [
+      0.02296666666666667,
+      0.0,
+      0.056819999999999975,
+      0.030010000000000002,
+      0.027040000000000012,
+      0.0,
+      0.0,
+      6.666666666665932e-06,
+      4.333333333333101e-05,
+      0.0,
+      0.00035000000000000276,
+      0.0003200000000000041,
+      0.0,
+      0.0003100000000000045,
+      0.0,
+      3.3333333333332596e-05
+    ],
+    [
+      0.08457333333333332,
+      0.0,
+      0.06366333333333334,
+      9.999999999999267e-06,
+      0.20902666666666664,
+      0.0,
+      0.0,
+      0.00010999999999999941,
+      0.00017666666666666392,
+      0.0,
+      0.0007599999999999995,
+      0.0010133333333333372,
+      1.3333333333326776e-05,
+      0.0037066666666666684,
+      3.666666666666115e-05,
+      0.0005100000000000012
+    ],
+    [
+      0.022513333333333326,
+      0.0,
+      0.025130000000000006,
+      5.999999999999799e-05,
+      0.26371333333333336,
+      0.0,
+      0.0,
+      0.0010333333333333373,
+      0.01271666666666666,
+      0.0,
+      0.022066666666666675,
+      0.006900000000000002,
+      0.0,
+      0.0005533333333333334,
+      0.0001133333333333196,
+      0.002699999999999994
+    ],
+    [
+      0.01202666666666666,
+      0.0,
+      0.03339999999999999,
+      7.666666666666397e-05,
+      0.2519333333333333,
+      0.0,
+      0.0,
+      0.00013333333333334096,
+      0.00021999999999999619,
+      0.0,
+      0.0009299999999999881,
+      0.0011099999999999962,
+      9.999999999999303e-06,
+      0.0028233333333333326,
+      1.6666666666665885e-05,
+      0.0005199999999999991
+    ],
+    [
+      0.022896666666666666,
+      0.0,
+      0.10081,
+      0.016103333333333338,
+      0.04851999999999999,
+      0.0,
+      0.0,
+      0.00035666666666665667,
+      3.333333333332966e-06,
+      0.0,
+      0.00021333333333333385,
+      0.028523333333333324,
+      0.0,
+      0.0002099999999999961,
+      6.666666666666395e-06,
+      0.0006566666666666625
+    ],
+    [
+      0.06848,
+      0.0,
+      0.08591000000000001,
+      0.0,
+      0.17722666666666667,
+      0.0,
+      0.0,
+      0.0029000000000000063,
+      0.022353333333333333,
+      0.0,
+      0.02518666666666666,
+      0.014513333333333335,
+      6.6666666666682455e-06,
+      0.0005633333333333433,
+      0.00026666666666667747,
+      0.014193333333333343
+    ],
+    [
+      0.0685,
+      0.0,
+      0.0002033333333333311,
+      0.00319333333333333,
+      0.001813333333333328,
+      0.0,
+      0.0,
+      3.6666666666666645e-05,
+      0.00047999999999999844,
+      0.0,
+      0.00211333333333333,
+      0.0005899999999999984,
+      1.000000000000009e-05,
+      0.007616666666666664,
+      9.333333333333421e-05,
+      0.00044999999999999646
+    ]
+  ],
+  "global_importance": [
+    {
+      "feature": "cong_Severe",
+      "mean_abs_shap": 0.1399,
+      "mean_signed_shap": 0.1399
+    },
+    {
+      "feature": "cong_Heavy",
+      "mean_abs_shap": 0.0523,
+      "mean_signed_shap": 0.0523
+    },
+    {
+      "feature": "travel_time_min",
+      "mean_abs_shap": 0.0431,
+      "mean_signed_shap": 0.0431
+    },
+    {
+      "feature": "weath_Rain",
+      "mean_abs_shap": 0.0076,
+      "mean_signed_shap": 0.0076
+    },
+    {
+      "feature": "weath_Mist",
+      "mean_abs_shap": 0.0074,
+      "mean_signed_shap": 0.0074
+    },
+    {
+      "feature": "cong_Moderate",
+      "mean_abs_shap": 0.0071,
+      "mean_signed_shap": 0.0071
+    },
+    {
+      "feature": "weath_Fog",
+      "mean_abs_shap": 0.0051,
+      "mean_signed_shap": 0.0051
+    },
+    {
+      "feature": "weath_Thunderstorm",
+      "mean_abs_shap": 0.0027,
+      "mean_signed_shap": 0.0027
+    },
+    {
+      "feature": "weath_Snow",
+      "mean_abs_shap": 0.0023,
+      "mean_signed_shap": 0.0023
+    },
+    {
+      "feature": "weath_Drizzle",
+      "mean_abs_shap": 0.0007,
+      "mean_signed_shap": 0.0007
+    },
+    {
+      "feature": "weath_Squall",
+      "mean_abs_shap": 0.0001,
+      "mean_signed_shap": 0.0001
+    },
+    {
+      "feature": "cong_Free-Flow",
+      "mean_abs_shap": 0.0,
+      "mean_signed_shap": 0.0
+    },
+    {
+      "feature": "weath_Clear",
+      "mean_abs_shap": 0.0,
+      "mean_signed_shap": 0.0
+    },
+    {
+      "feature": "weath_Clouds",
+      "mean_abs_shap": 0.0,
+      "mean_signed_shap": 0.0
+    },
+    {
+      "feature": "weath_Haze",
+      "mean_abs_shap": 0.0,
+      "mean_signed_shap": 0.0
+    },
+    {
+      "feature": "weath_Smoke",
+      "mean_abs_shap": 0.0,
+      "mean_signed_shap": 0.0
+    }
+  ],
+  "per_case_summary": [
+    {
+      "case": "Case1_2028-10-03_20:00",
+      "datetime": "2028-10-03 20:00",
+      "decision": "GO",
+      "friction_score": 0.1477,
+      "travel_time_min": 20.43,
+      "top_3_shap_drivers": "cong_Heavy (+0.0568) | cong_Moderate (+0.0300) | cong_Severe (+0.0270)"
+    },
+    {
+      "case": "Case2_2028-01-26_07:00",
+      "datetime": "2028-01-26 07:00",
+      "decision": "CAUTION",
+      "friction_score": 0.3771,
+      "travel_time_min": 26.94,
+      "top_3_shap_drivers": "cong_Severe (+0.2090) | travel_time_min (+0.0846) | cong_Heavy (+0.0637)"
+    },
+    {
+      "case": "Case3_2028-09-01_06:00",
+      "datetime": "2028-09-01 06:00",
+      "decision": "CAUTION",
+      "friction_score": 0.3901,
+      "travel_time_min": 20.38,
+      "top_3_shap_drivers": "cong_Severe (+0.2637) | cong_Heavy (+0.0251) | travel_time_min (+0.0225)"
+    },
+    {
+      "case": "Manual_2028-01-26_06:00",
+      "datetime": "2028-01-26 06:00",
+      "decision": "CAUTION",
+      "friction_score": 0.3149,
+      "travel_time_min": 19.27,
+      "top_3_shap_drivers": "cong_Severe (+0.2519) | cong_Heavy (+0.0334) | travel_time_min (+0.0120)"
+    },
+    {
+      "case": "Manual_2029-04-26_19:00",
+      "datetime": "2029-04-26 19:00",
+      "decision": "CAUTION",
+      "friction_score": 0.2615,
+      "travel_time_min": 20.42,
+      "top_3_shap_drivers": "cong_Heavy (+0.1008) | cong_Severe (+0.0485) | weath_Rain (+0.0285)"
+    },
+    {
+      "case": "Manual_2028-08-11_09:00",
+      "datetime": "2028-08-11 09:00",
+      "decision": "CAUTION",
+      "friction_score": 0.4554,
+      "travel_time_min": 25.24,
+      "top_3_shap_drivers": "cong_Severe (+0.1772) | cong_Heavy (+0.0859) | travel_time_min (+0.0685)"
+    },
+    {
+      "case": "Manual_2027-12-26_09:00",
+      "datetime": "2027-12-26 09:00",
+      "decision": "GO",
+      "friction_score": 0.1243,
+      "travel_time_min": 25.24,
+      "top_3_shap_drivers": "travel_time_min (+0.0685) | weath_Snow (+0.0076) | cong_Moderate (+0.0032)"
+    }
+  ]
+}

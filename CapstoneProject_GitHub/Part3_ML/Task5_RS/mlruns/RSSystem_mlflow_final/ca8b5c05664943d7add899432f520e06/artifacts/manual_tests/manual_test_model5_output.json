@@ -1,0 +1,42 @@
+{
+  "query_datetime": "2029-04-26 19:00",
+  "day_of_week": "Thursday (Weekday)",
+  "A_estimated_travel_time_min": 20.42,
+  "B_weather_top3": [
+    {
+      "label": "Clouds",
+      "probability_pct": 63.43
+    },
+    {
+      "label": "Rain",
+      "probability_pct": 23.29
+    },
+    {
+      "label": "Clear",
+      "probability_pct": 11.95
+    }
+  ],
+  "C_congestion_top3": [
+    {
+      "label": "Heavy",
+      "probability_pct": 48.01
+    },
+    {
+      "label": "Moderate",
+      "probability_pct": 17.91
+    },
+    {
+      "label": "Free-Flow",
+      "probability_pct": 17.91
+    }
+  ],
+  "D_recommended_action": "Go with caution due to heavy traffic and high chance of rain; allow extra travel time.",
+  "decision_metadata": {
+    "decision_code": "CAUTION",
+    "requested_friction_score": 0.2615,
+    "no_go_reason": "",
+    "recommended_alternative": null,
+    "go_tip_alternative": null,
+    "caution_hint_alternative": null
+  }
+}

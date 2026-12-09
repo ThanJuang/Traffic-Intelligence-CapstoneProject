@@ -1,0 +1,214 @@
+{
+  "eval_metrics_v3": {
+    "decision_concordance_rate": 100.0,
+    "mean_time_saved_min": 22.0,
+    "numeric_faithfulness_rate": 100.0
+  },
+  "benchmark_cases": [
+    {
+      "case_id": "TC01_Example1_GoodWindow",
+      "expected_action": "GO",
+      "actual_action": "GO",
+      "match": true,
+      "numeric_faithful": true,
+      "friction_score": 0.1547,
+      "recommendation": "Go. It\u2019s a good window to travel."
+    },
+    {
+      "case_id": "TC02_Example2_EveningSnowRush",
+      "expected_action": "DELAY_RECOMMENDED",
+      "actual_action": "DELAY_RECOMMENDED",
+      "match": true,
+      "numeric_faithful": true,
+      "friction_score": 0.5979,
+      "recommendation": "Heavy traffic. High chance of snow. Go with caution or leave at 2100, free-flow traffic and clear conditions."
+    },
+    {
+      "case_id": "TC03_MildSnow_FreeFlow_GO",
+      "expected_action": "GO",
+      "actual_action": "GO",
+      "match": true,
+      "numeric_faithful": true,
+      "friction_score": 0.1269,
+      "recommendation": "Go. It\u2019s a good window to travel."
+    },
+    {
+      "case_id": "TC04_ModerateSnow_Persistent_CAUTION",
+      "expected_action": "CAUTION",
+      "actual_action": "CAUTION",
+      "match": true,
+      "numeric_faithful": true,
+      "friction_score": 0.351,
+      "recommendation": "Moderate traffic. High chance of snow. Go with caution and allow extra travel time."
+    },
+    {
+      "case_id": "TC05_ExtremeSnow_FreeFlow_NOGO",
+      "expected_action": "NO_GO",
+      "actual_action": "NO_GO",
+      "match": true,
+      "numeric_faithful": true,
+      "friction_score": 0.3299,
+      "recommendation": "No-Go. Extreme heavy snow hazard (82.0%). Postpone travel until severe weather clears."
+    },
+    {
+      "case_id": "TC06_ExtremeSquall_FreeFlow_NOGO",
+      "expected_action": "NO_GO",
+      "actual_action": "NO_GO",
+      "match": true,
+      "numeric_faithful": true,
+      "friction_score": 0.323,
+      "recommendation": "No-Go. Extreme squall hazard (70.0%). Postpone travel until severe weather clears."
+    },
+    {
+      "case_id": "TC07_ExtremeCompoundStormFog_NOGO",
+      "expected_action": "NO_GO",
+      "actual_action": "NO_GO",
+      "match": true,
+      "numeric_faithful": true,
+      "friction_score": 0.2918,
+      "recommendation": "No-Go. Extreme compound storm/low-visibility hazard (85.0%). Postpone travel until severe weather clears."
+    },
+    {
+      "case_id": "TC08_MorningRush_Clearing_DELAY",
+      "expected_action": "DELAY_RECOMMENDED",
+      "actual_action": "DELAY_RECOMMENDED",
+      "match": true,
+      "numeric_faithful": true,
+      "friction_score": 0.4558,
+      "recommendation": "Heavy traffic. High chance of mist. Go with caution or leave at 1100, free-flow traffic and clear conditions."
+    }
+  ],
+  "live_example_1": {
+    "query_datetime": "2027-10-15 07:00",
+    "A_estimated_travel_time_min": 25.09,
+    "B_weather_top3": [
+      {
+        "label": "Mist",
+        "probability_pct": 34.12
+      },
+      {
+        "label": "Clouds",
+        "probability_pct": 30.67
+      },
+      {
+        "label": "Clear",
+        "probability_pct": 16.48
+      }
+    ],
+    "C_congestion_top3": [
+      {
+        "label": "Severe",
+        "probability_pct": 91.16
+      },
+      {
+        "label": "Heavy",
+        "probability_pct": 8.82
+      },
+      {
+        "label": "Free-Flow",
+        "probability_pct": 0.01
+      }
+    ],
+    "D_recommended_action": "Severe traffic. High chance of mist. Go with caution and allow extra travel time.",
+    "decision_metadata": {
+      "decision_code": "CAUTION",
+      "requested_friction_score": 0.4402,
+      "no_go_reason": "",
+      "recommended_alternative": null
+    }
+  },
+  "live_example_2": {
+    "query_datetime": "2027-01-08 18:00",
+    "A_estimated_travel_time_min": 26.94,
+    "B_weather_top3": [
+      {
+        "label": "Clear",
+        "probability_pct": 68.65
+      },
+      {
+        "label": "Clouds",
+        "probability_pct": 26.03
+      },
+      {
+        "label": "Haze",
+        "probability_pct": 3.21
+      }
+    ],
+    "C_congestion_top3": [
+      {
+        "label": "Heavy",
+        "probability_pct": 59.15
+      },
+      {
+        "label": "Severe",
+        "probability_pct": 31.03
+      },
+      {
+        "label": "Moderate",
+        "probability_pct": 6.08
+      }
+    ],
+    "D_recommended_action": "Heavy traffic. Unsettled weather conditions. Go with caution or leave at 2100, free-flow traffic and clear conditions.",
+    "decision_metadata": {
+      "decision_code": "DELAY_RECOMMENDED",
+      "requested_friction_score": 0.3238,
+      "no_go_reason": "",
+      "recommended_alternative": {
+        "datetime": "2027-01-08 21:00",
+        "hour_str": "2100",
+        "offset_hours": 3,
+        "estimated_travel_time_min": 20.35,
+        "weather_top3": [
+          {
+            "label": "Clear",
+            "probability_pct": 81.67
+          },
+          {
+            "label": "Clouds",
+            "probability_pct": 14.24
+          },
+          {
+            "label": "Haze",
+            "probability_pct": 2.1
+          }
+        ],
+        "congestion_top3": [
+          {
+            "label": "Free-Flow",
+            "probability_pct": 79.57
+          },
+          {
+            "label": "Moderate",
+            "probability_pct": 8.72
+          },
+          {
+            "label": "Severe",
+            "probability_pct": 7.43
+          }
+        ],
+        "weather_probs_full": {
+          "Clear": 0.8166714906692505,
+          "Clouds": 0.14244161546230316,
+          "Drizzle": 0.0006788899190723896,
+          "Fog": 0.00039350910810753703,
+          "Haze": 0.0209980271756649,
+          "Mist": 0.008283989503979683,
+          "Rain": 0.0057737515307962894,
+          "Smoke": 6.452818979596486e-06,
+          "Snow": 0.004198319744318724,
+          "Squall": 2.333396150788758e-05,
+          "Thunderstorm": 0.0005304868682287633
+        },
+        "congestion_probs_full": {
+          "Free-Flow": 0.7957061529159546,
+          "Heavy": 0.042767420411109924,
+          "Moderate": 0.08718869835138321,
+          "Severe": 0.07433772832155228
+        },
+        "friction_score": 0.0719,
+        "is_no_go": false,
+        "no_go_reason": ""
+      }
+    }
+  }
+}

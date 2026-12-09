@@ -1,0 +1,36 @@
+{
+  "monitor_version": "RS6_evidently_v3",
+  "scenario": "simulated_drift_batch",
+  "reference_rows": 8,
+  "current_rows": 8,
+  "html_report": "C:\\Users\\ASUS\\NUS Notebooks\\M33_CapstoneProject\\capstone_part3_RS\\evidently_reports\\evidently_rs6_simulated_drift_batch.html",
+  "trigger_file": "C:\\Users\\ASUS\\NUS Notebooks\\M33_CapstoneProject\\capstone_part3_RS\\evidently_reports\\retrain_trigger.json",
+  "gate": {
+    "status": "DRIFT_TRIGGER_RETRAIN",
+    "user_message": "Drifted detected: Triggering retraining",
+    "drift_share": 0.4444,
+    "alert_threshold": 0.25,
+    "drifted_output_groups": [
+      "travel_time",
+      "congestion",
+      "weather"
+    ],
+    "drifted_columns": [
+      "estimated_travel_time_min",
+      "cong_heavy_prob_pct",
+      "top_weather_label",
+      "weath_rain_snow_prob_pct"
+    ],
+    "investigation_required": true,
+    "retrain_triggered": true
+  },
+  "column_scores": {
+    "estimated_travel_time_min": 7.5314,
+    "top_congestion_prob_pct": 1.094,
+    "cong_severe_prob_pct": 1.236,
+    "cong_heavy_prob_pct": 1.5177,
+    "top_weather_prob_pct": 0.6555,
+    "weath_clear_prob_pct": 0.1905,
+    "weath_rain_snow_prob_pct": 7.5538
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "triggered": true,
+  "scenario": "normal_current_batch",
+  "status": "DRIFT_TRIGGER_RETRAIN",
+  "message": "Drifted detected: Triggering retraining",
+  "drift_share": 0.3333,
+  "drifted_output_groups": [
+    "congestion",
+    "weather"
+  ],
+  "drifted_columns": [
+    "top_congestion_label",
+    "cong_heavy_prob_pct",
+    "top_weather_label"
+  ],
+  "retrain_targets": [
+    "CapStone_P3_T1_rgs2 (RF travel time)",
+    "P3_LSTM_model3 (Congestion & Weather LSTMs)"
+  ]
+}

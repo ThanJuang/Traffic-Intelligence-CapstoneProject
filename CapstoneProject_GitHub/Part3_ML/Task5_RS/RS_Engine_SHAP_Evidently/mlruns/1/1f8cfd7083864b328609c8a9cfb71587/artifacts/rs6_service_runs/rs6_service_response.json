@@ -1,0 +1,102 @@
+{
+  "engine_version": "RS6_standalone_clean_v1",
+  "query_datetime": "2028-10-06 18:00",
+  "day_of_week": "Friday (Weekday)",
+  "A_estimated_travel_time_min": 25.22,
+  "B_weather_top3": [
+    {
+      "label": "Clouds",
+      "probability_pct": 55.59
+    },
+    {
+      "label": "Clear",
+      "probability_pct": 39.85
+    },
+    {
+      "label": "Haze",
+      "probability_pct": 1.39
+    }
+  ],
+  "C_congestion_top3": [
+    {
+      "label": "Heavy",
+      "probability_pct": 57.5
+    },
+    {
+      "label": "Severe",
+      "probability_pct": 28.66
+    },
+    {
+      "label": "Moderate",
+      "probability_pct": 7.49
+    }
+  ],
+  "D_recommended_action": "Go with caution due to heavy traffic (clouds weather is favorable); allow extra travel time. Leaving 1 hour later at 1900 is faster at 20.4 min vs. 25.2 min now.",
+  "decision_metadata": {
+    "decision_code": "CAUTION",
+    "requested_friction_score": 0.3093,
+    "no_go_reason": "",
+    "recommended_alternative": null,
+    "go_tip_alternative": null,
+    "caution_hint_alternative": {
+      "datetime": "2028-10-06 19:00",
+      "day_name": "Friday",
+      "is_weekend": false,
+      "hour_str": "1900",
+      "offset_hours": 1,
+      "estimated_travel_time_min": 20.35,
+      "weather_top3": [
+        {
+          "label": "Clouds",
+          "probability_pct": 57.15
+        },
+        {
+          "label": "Clear",
+          "probability_pct": 38.79
+        },
+        {
+          "label": "Haze",
+          "probability_pct": 1.17
+        }
+      ],
+      "congestion_top3": [
+        {
+          "label": "Heavy",
+          "probability_pct": 34.11
+        },
+        {
+          "label": "Free-Flow",
+          "probability_pct": 30.95
+        },
+        {
+          "label": "Severe",
+          "probability_pct": 21.22
+        }
+      ],
+      "weather_probs_full": {
+        "Clear": 0.3879404664039612,
+        "Clouds": 0.5714882016181946,
+        "Drizzle": 0.0013404272031039,
+        "Fog": 0.0002476444060448557,
+        "Haze": 0.011650017462670803,
+        "Mist": 0.007479722145944834,
+        "Rain": 0.00811956450343132,
+        "Smoke": 4.411254394653952e-06,
+        "Snow": 0.011516439728438854,
+        "Squall": 1.715202051855158e-05,
+        "Thunderstorm": 0.00019598302606027573
+      },
+      "congestion_probs_full": {
+        "Free-Flow": 0.30945712327957153,
+        "Heavy": 0.341071218252182,
+        "Moderate": 0.13729827105998993,
+        "Severe": 0.21217337250709534
+      },
+      "friction_score": 0.1973,
+      "is_no_go": false,
+      "no_go_reason": "",
+      "severe_prob": 0.21217337250709534,
+      "high_cong_prob": 0.5532445907592773
+    }
+  }
+}

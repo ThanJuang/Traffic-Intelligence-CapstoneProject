@@ -1,0 +1,10 @@
+2026-12-02 00:00:54,475 | INFO | ==========================================================
+2026-12-02 00:00:54,478 | INFO | STAGE: p3t1_rgs1_setup | Dataset: C:\Users\ASUS\Desktop\ML-AI\Module33_CapstoneProject\Instructions&Data\Traffic_Volume_HighRisk_Q1Q2.csv | Shape: (48187, 43)
+2026-12-02 00:01:46,755 | INFO | ==========================================================
+2026-12-02 00:01:46,757 | INFO | STAGE: p3t1_rgs1_setup | Dataset: C:\Users\ASUS\Desktop\ML-AI\Module33_CapstoneProject\Instructions&Data\Traffic_Volume_HighRisk_Q1Q2.csv | Shape: (48187, 43)
+2026-12-02 00:01:46,842 | INFO | TARGET travel_time_min | Baseline: 18.0 min | Mean: 27.163 | Std: 7.790 | Min: 18.000 | Median: 24.192 | Max: 42.336
+2026-12-02 00:01:46,844 | INFO | SAFE FEATURES (37): ['holiday', 'rain_1h', 'snow_1h', 'clouds_all', 'weather_main', 'weather_description', 'hour', 'day_of_week', 'is_weekend', 'hour_sin', 'hour_cos', 'dow_sin', 'dow_cos', 'temp_c', 'is_freezing', 'has_rain', 'has_snow', 'has_precipitation', 'is_adverse_weather', 'weather_clear', 'weather_clouds', 'weather_drizzle', 'weather_fog', 'weather_haze', 'weather_mist', 'weather_rain', 'weather_smoke', 'weather_snow', 'weather_squall', 'weather_thunderstorm', 'weather_desc_freq', 'temp_c_z', 'clouds_all_z', 'temp_c_01', 'clouds_all_01', 'rain_1h_log1p_01', 'snow_1h_log1p_01']
+2026-12-02 00:01:46,846 | INFO | SHARED LOG PATH: C:\Users\ASUS\NUS Notebooks\M33_CapstoneProject\logs\p3t1_rgs1_rgs2.log
+2026-12-02 00:03:18,548 | INFO | SPLIT chronological_80_20 | Train rows: 38549 | Test rows: 9638 | Train y mean: 27.158 | Test y mean: 27.182
+2026-12-02 00:03:19,309 | INFO | MODEL rgs1 (Ridge, alpha=10.0) | Train MAE: 3.9796 | Train R2: 0.6051 | Test MAE: 3.9864 | Test R2: 0.5961
+2026-12-02 00:03:19,321 | INFO | SAVED rgs1 pipeline to: C:\Users\ASUS\NUS Notebooks\M33_CapstoneProject\capstone_part3\artifacts\rgs1_ridge_pipeline.joblib

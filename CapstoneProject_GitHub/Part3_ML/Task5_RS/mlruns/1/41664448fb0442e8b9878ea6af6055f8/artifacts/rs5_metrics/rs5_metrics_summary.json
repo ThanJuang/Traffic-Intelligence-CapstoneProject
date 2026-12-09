@@ -1,0 +1,94 @@
+{
+  "summary": {
+    "rs5_benchmark_concordance_pct": 0.0,
+    "rs5_locked_cases_count": 7,
+    "rs5_common_sense_no_slower_alt_pct": 100.0,
+    "rs5_slower_alt_violations": 0,
+    "rs5_mean_friction_score": 0.2959,
+    "rs5_mean_travel_time_min": 22.56,
+    "rs5_min_time_savings_threshold_min": 3.0,
+    "rs5_decision_counts": {
+      "CAUTION": 5,
+      "GO": 2
+    }
+  },
+  "per_case": [
+    {
+      "case": "Case1_2028-10-03_20:00",
+      "datetime": "2028-10-03 20:00",
+      "day_type": "Tuesday (Weekday)",
+      "decision": "GO",
+      "friction": 0.1477,
+      "travel_min": 20.43,
+      "alt_hour": "-",
+      "alt_min": NaN,
+      "time_saved_min": 0.0
+    },
+    {
+      "case": "Case2_2028-01-26_07:00",
+      "datetime": "2028-01-26 07:00",
+      "day_type": "Wednesday (Weekday)",
+      "decision": "CAUTION",
+      "friction": 0.3771,
+      "travel_min": 26.94,
+      "alt_hour": "0800",
+      "alt_min": 19.87,
+      "time_saved_min": 7.07
+    },
+    {
+      "case": "Case3_2028-09-01_06:00",
+      "datetime": "2028-09-01 06:00",
+      "day_type": "Friday (Weekday)",
+      "decision": "CAUTION",
+      "friction": 0.3901,
+      "travel_min": 20.38,
+      "alt_hour": "-",
+      "alt_min": NaN,
+      "time_saved_min": 0.0
+    },
+    {
+      "case": "Manual_2028-01-26_06:00",
+      "datetime": "2028-01-26 06:00",
+      "day_type": "Wednesday (Weekday)",
+      "decision": "CAUTION",
+      "friction": 0.3149,
+      "travel_min": 19.27,
+      "alt_hour": "-",
+      "alt_min": NaN,
+      "time_saved_min": 0.0
+    },
+    {
+      "case": "Manual_2029-04-26_19:00",
+      "datetime": "2029-04-26 19:00",
+      "day_type": "Thursday (Weekday)",
+      "decision": "CAUTION",
+      "friction": 0.2615,
+      "travel_min": 20.42,
+      "alt_hour": "-",
+      "alt_min": NaN,
+      "time_saved_min": 0.0
+    },
+    {
+      "case": "Manual_2028-08-11_09:00",
+      "datetime": "2028-08-11 09:00",
+      "day_type": "Friday (Weekday)",
+      "decision": "CAUTION",
+      "friction": 0.4554,
+      "travel_min": 25.24,
+      "alt_hour": "1000",
+      "alt_min": 20.43,
+      "time_saved_min": 4.81
+    },
+    {
+      "case": "Manual_2027-12-26_09:00",
+      "datetime": "2027-12-26 09:00",
+      "day_type": "Sunday (Weekend)",
+      "decision": "GO",
+      "friction": 0.1243,
+      "travel_min": 25.24,
+      "alt_hour": "-",
+      "alt_min": NaN,
+      "time_saved_min": 0.0
+    }
+  ]
+}

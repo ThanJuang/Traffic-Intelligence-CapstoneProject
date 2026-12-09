@@ -1,0 +1,39 @@
+{
+  "query_datetime": "2028-10-06 08:00",
+  "A_estimated_travel_time_min": 26.92,
+  "B_weather_top3": [
+    {
+      "label": "Clouds",
+      "probability_pct": 58.84
+    },
+    {
+      "label": "Clear",
+      "probability_pct": 16.44
+    },
+    {
+      "label": "Mist",
+      "probability_pct": 12.96
+    }
+  ],
+  "C_congestion_top3": [
+    {
+      "label": "Severe",
+      "probability_pct": 83.37
+    },
+    {
+      "label": "Heavy",
+      "probability_pct": 16.62
+    },
+    {
+      "label": "Free-Flow",
+      "probability_pct": 0.01
+    }
+  ],
+  "D_recommended_action": "Severe traffic. High chance of mist. Go with caution and allow extra travel time.",
+  "decision_metadata": {
+    "decision_code": "CAUTION",
+    "requested_friction_score": 0.4255,
+    "no_go_reason": "",
+    "recommended_alternative": null
+  }
+}

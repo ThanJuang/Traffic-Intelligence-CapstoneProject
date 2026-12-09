@@ -1,0 +1,18 @@
+2026-12-01 23:12:06,085 | INFO | p3t1cls1 | ==========================================================
+2026-12-01 23:12:06,087 | INFO | p3t1cls1 | STAGE: p3t1cls1 (Logistic Regression Baseline)
+2026-12-01 23:12:06,088 | INFO | p3t1cls1 | Dataset: Traffic_Volume_HighRisk_Q1Q2.csv | Split: chronological 80/20
+2026-12-01 23:12:06,090 | INFO | p3t1cls1 | Metrics -> Accuracy: 0.9501 | Precision: 0.7763 | F1: 0.8698 | ROC-AUC: 0.9894
+2026-12-01 23:12:06,092 | INFO | p3t1cls1 | Combined log file location: C:\Users\ASUS\NUS Notebooks\M33_CapstoneProject\logs\p3t1_cls1_cls2.log
+2026-12-01 23:23:42,824 | INFO | p3t1cls2 | ==========================================================
+2026-12-01 23:23:42,826 | INFO | p3t1cls2 | STAGE: p3t1cls2 (Random Forest Bagging Ensemble)
+2026-12-01 23:23:42,827 | INFO | p3t1cls2 | Split: chronological 80/20 | Train: 38549 | Test: 9638 | Features: 37
+2026-12-01 23:23:42,828 | INFO | p3t1cls2 | RF Hyperparameters: {'n_estimators': 300, 'max_depth': 15, 'min_samples_split': 10, 'min_samples_leaf': 10, 'class_weight': 'balanced_subsample', 'n_jobs': -1, 'random_state': 42}
+2026-12-01 23:23:47,898 | INFO | p3t1cls2 | Metrics -> Accuracy: 0.9735 | Precision: 0.8699 | F1: 0.9267 | ROC-AUC: 0.9942
+2026-12-01 23:23:47,899 | INFO | p3t1cls2 | Appended p3t1cls2 results to: C:\Users\ASUS\NUS Notebooks\M33_CapstoneProject\logs\p3t1_cls1_cls2.log
+2026-12-01 23:24:45,873 | INFO | p3t1cls2 | === Plotting Model 2 (Random Forest) ROC Curve ===
+2026-12-01 23:24:46,134 | INFO | p3t1cls2 | p3t1cls2 Test ROC-AUC: 0.9942 (across 9638 test rows)
+2026-12-01 23:24:46,498 | INFO | p3t1cls2 | p3t1cls2 ROC curve plotted; log file at: C:\Users\ASUS\NUS Notebooks\M33_CapstoneProject\logs\p3t1_cls1_cls2.log
+2026-12-01 23:29:02,601 | INFO | p3t1cls2 | ==========================================================
+2026-12-01 23:29:02,606 | INFO | p3t1cls2 | STAGE: p3t1_comparison (Cls1 Logistic Regression vs. Cls2 Random Forest)
+2026-12-01 23:29:02,615 | INFO | p3t1cls2 | p3t1cls1 (Logistic Regression) | Type: Linear (Single Model) | Params: [penalty='l2' (default C=1.0), max_iter=1000, class_weight='balanced', random_state=42] | Acc: 0.9501 | Prec: 0.7763 | F1: 0.8698 | AUC: 0.9894
+2026-12-01 23:29:02,617 | INFO | p3t1cls2 | p3t1cls2 (Random Forest) | Type: Bagging (300 Trees) | Params: [n_estimators=300, max_depth=15, min_samples_split=10, min_samples_leaf=10, class_weight='balanced_subsample'] | Acc: 0.9735 | Prec: 0.8699 | F1: 0.9267 | AUC: 0.9942

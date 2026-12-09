@@ -1,0 +1,27 @@
+{
+  "target_datetime": "2028-10-25 06:30",
+  "day_name": "Wednesday",
+  "estimated_travel_time_min": 38.5,
+  "top3_weather_pct": [
+    {
+      "condition": "Clear",
+      "probability_pct": 43.72
+    },
+    {
+      "condition": "Mist / Haze",
+      "probability_pct": 25.33
+    },
+    {
+      "condition": "Clouds",
+      "probability_pct": 22.5
+    }
+  ],
+  "congestion_tiers_pct": {
+    "Free-Flow": 0.0,
+    "Moderate": 42.86,
+    "Heavy": 47.62,
+    "Severe": 9.52
+  },
+  "rs2_slot_score": 28.15,
+  "recommended_course_of_action": "Shift departure by -2h (to 04:00) \u2014 lowers RF travel time from 38.50 min to 18.42 min (RS2 score: 28.15 -> 5.05)."
+}

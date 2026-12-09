@@ -1,0 +1,18 @@
+{
+  "w_cong": 0.3,
+  "w_weath": 0.35,
+  "w_time": 0.35,
+  "go_threshold": 0.26,
+  "delay_improvement_margin": 0.12,
+  "lookahead_hours": 3,
+  "baseline_free_flow_min": 18.0,
+  "max_acceptable_time_min": 55.0,
+  "no_go_storm_single_prob": 0.65,
+  "no_go_snow_single_prob": 0.75,
+  "no_go_extreme_compound_prob": 0.8,
+  "no_go_compound_active_min": 0.4,
+  "llm_temperature": 0.2,
+  "llm_model_name": "gemini-3.8-flash",
+  "go_congestion_tip_prob": 0.45,
+  "min_time_savings_min": 3.0
+}

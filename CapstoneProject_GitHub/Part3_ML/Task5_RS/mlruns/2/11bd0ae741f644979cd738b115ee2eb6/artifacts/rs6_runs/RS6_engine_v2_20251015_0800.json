@@ -1,0 +1,40 @@
+{
+  "engine_version": "RS6_engine_v2",
+  "query_datetime": "2025-10-15 08:00",
+  "day_of_week": "Wednesday (Weekday)",
+  "A_estimated_travel_time_min": 20.42,
+  "B_weather_top3": [
+    {
+      "label": "Clear",
+      "probability_pct": 65.03
+    },
+    {
+      "label": "Clouds",
+      "probability_pct": 22.48
+    },
+    {
+      "label": "Mist",
+      "probability_pct": 6.44
+    }
+  ],
+  "C_congestion_top3": [
+    {
+      "label": "Heavy",
+      "probability_pct": 59.69
+    },
+    {
+      "label": "Severe",
+      "probability_pct": 40.3
+    },
+    {
+      "label": "Moderate",
+      "probability_pct": 0.01
+    }
+  ],
+  "D_recommended_action": "Go with caution due to heavy traffic (clear weather is favorable); allow extra travel time.",
+  "decision_code": "CAUTION",
+  "requested_friction_score": 0.2948,
+  "recommended_alternative": null,
+  "go_tip_alternative": null,
+  "caution_hint_alternative": null
+}

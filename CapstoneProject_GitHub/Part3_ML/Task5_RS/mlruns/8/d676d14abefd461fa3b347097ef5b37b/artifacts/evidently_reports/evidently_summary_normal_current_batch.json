@@ -1,0 +1,31 @@
+{
+  "monitor_version": "RS6_evidently_v1",
+  "scenario": "normal_current_batch",
+  "reference_rows": 8,
+  "current_rows": 8,
+  "html_report": "C:\\Users\\ASUS\\NUS Notebooks\\M33_CapstoneProject\\capstone_part3_RS\\evidently_reports\\evidently_rs6_normal_current_batch.html",
+  "trigger_file": null,
+  "gate": {
+    "status": "ALERT_INVESTIGATION",
+    "user_message": "system requires investigation",
+    "drift_share": 0.3333,
+    "alert_threshold": 0.25,
+    "retrain_threshold": 0.5,
+    "drifted_columns": [
+      "top_congestion_label",
+      "cong_heavy_prob_pct",
+      "top_weather_label"
+    ],
+    "investigation_required": true,
+    "retrain_triggered": false
+  },
+  "column_scores": {
+    "estimated_travel_time_min": 0.7873,
+    "top_congestion_prob_pct": 0.0278,
+    "cong_severe_prob_pct": 0.2341,
+    "cong_heavy_prob_pct": 1.5177,
+    "top_weather_prob_pct": 0.5864,
+    "weath_clear_prob_pct": 0.1905,
+    "weath_rain_snow_prob_pct": 0.4844
+  }
+}

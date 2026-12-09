@@ -1,0 +1,42 @@
+{
+  "query_datetime": "2027-12-26 09:00",
+  "day_of_week": "Sunday (Weekend)",
+  "A_estimated_travel_time_min": 25.24,
+  "B_weather_top3": [
+    {
+      "label": "Clear",
+      "probability_pct": 36.75
+    },
+    {
+      "label": "Haze",
+      "probability_pct": 30.96
+    },
+    {
+      "label": "Clouds",
+      "probability_pct": 24.51
+    }
+  ],
+  "C_congestion_top3": [
+    {
+      "label": "Free-Flow",
+      "probability_pct": 95.75
+    },
+    {
+      "label": "Moderate",
+      "probability_pct": 3.54
+    },
+    {
+      "label": "Severe",
+      "probability_pct": 0.61
+    }
+  ],
+  "D_recommended_action": "Go, it\u2019s a good time to travel with free-flow traffic, though watch for haze.",
+  "decision_metadata": {
+    "decision_code": "GO",
+    "requested_friction_score": 0.1243,
+    "no_go_reason": "",
+    "recommended_alternative": null,
+    "go_tip_alternative": null,
+    "caution_hint_alternative": null
+  }
+}

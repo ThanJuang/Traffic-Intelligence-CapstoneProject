@@ -1,0 +1,27 @@
+{
+  "target_datetime": "2026-12-10 08:30",
+  "day_name": "Thursday",
+  "estimated_travel_time_min": 38.57,
+  "top3_weather_pct": [
+    {
+      "condition": "Clear",
+      "probability_pct": 45.87
+    },
+    {
+      "condition": "Mist / Haze",
+      "probability_pct": 24.36
+    },
+    {
+      "condition": "Clouds",
+      "probability_pct": 22.0
+    }
+  ],
+  "congestion_tiers_pct": {
+    "Free-Flow": 0.0,
+    "Moderate": 42.69,
+    "Heavy": 47.63,
+    "Severe": 9.68
+  },
+  "rs2_slot_score": 28.241,
+  "recommended_course_of_action": "Shift departure by -3h (to 05:00) \u2014 lowers travel time from 38.57 min to 22.11 min (RS2 score: 28.24 -> 11.35)."
+}

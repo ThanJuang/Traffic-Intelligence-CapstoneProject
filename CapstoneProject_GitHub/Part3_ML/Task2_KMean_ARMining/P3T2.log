@@ -1,0 +1,129 @@
+2026-12-02 01:55:13 | INFO | === Task 2 (P3T2) Shared Log Initialized | Destination: C:\Users\ASUS\NUS Notebooks\M33_CapstoneProject\logs\P3T2.log ===
+2026-12-02 01:55:14 | INFO | [P3T2 | DATA_LOAD] Source: C:\Users\ASUS\Desktop\ML-AI\Module33_CapstoneProject\Instructions&Data\Traffic_Volume_HighRisk_Q1Q2.csv | Shape: (48187, 43)
+2026-12-02 01:55:14 | INFO | [P3T2 | DATA_LOAD] Columns (43): ['holiday', 'rain_1h', 'snow_1h', 'clouds_all', 'weather_main', 'weather_description', 'date_time', 'traffic_volume', 'hour', 'day_of_week', 'is_weekend', 'hour_sin', 'hour_cos', 'dow_sin', 'dow_cos', 'temp_c', 'is_freezing', 'has_rain', 'has_snow', 'has_precipitation', 'is_adverse_weather', 'weather_clear', 'weather_clouds', 'weather_drizzle', 'weather_fog', 'weather_haze', 'weather_mist', 'weather_rain', 'weather_smoke', 'weather_snow', 'weather_squall', 'weather_thunderstorm', 'weather_desc_freq', 'temp_c_z', 'clouds_all_z', 'temp_c_01', 'clouds_all_01', 'traffic_volume_01', 'rain_1h_log1p_01', 'snow_1h_log1p_01', 'congestion_4tier', 'congestion_category', 'high_risk']
+2026-12-02 01:56:36 | INFO | === [P3T2 | KMEANS | CELL 2] Dataset Shape & Feature Readiness Check Started ===
+2026-12-02 01:56:37 | INFO | [P3T2 | KMEANS] Raw Shape: (48187, 43) | Exact Duplicate Rows: 0 | Duplicate Timestamp Rows: 7612
+2026-12-02 01:56:37 | INFO | [P3T2 | KMEANS] Columns with Missing Values: {'holiday': 48126}
+2026-12-02 01:56:37 | INFO | [P3T2 | KMEANS] Clustering Feature Matrix Shape: (48187, 5) | Features: ['hour', 'hour_sin', 'hour_cos', 'traffic_volume', 'weather_severity'] | Dropped Non-Finite Rows: 0
+2026-12-02 01:56:37 | INFO | [P3T2 | KMEANS | STATS] hour               -> min=0.0000 | mean=11.3977 | median=11.0000 | std=6.9404 | max=23.0000
+2026-12-02 01:56:37 | INFO | [P3T2 | KMEANS | STATS] hour_sin           -> min=-1.0000 | mean=0.0144 | median=0.0000 | std=0.7084 | max=1.0000
+2026-12-02 01:56:37 | INFO | [P3T2 | KMEANS | STATS] hour_cos           -> min=-1.0000 | mean=0.0067 | median=0.0000 | std=0.7056 | max=1.0000
+2026-12-02 01:56:37 | INFO | [P3T2 | KMEANS | STATS] traffic_volume     -> min=0.0000 | mean=3259.6181 | median=3379.0000 | std=1986.9545 | max=7280.0000
+2026-12-02 01:56:37 | INFO | [P3T2 | KMEANS | STATS] weather_severity   -> min=0.0000 | mean=0.6731 | median=0.2500 | std=0.7396 | max=3.6733
+2026-12-02 02:13:55 | INFO | === [P3T2 | KMEANS | CELL 3] k=3..6 Sweep (Elbow Inertia & Silhouette) Started ===
+2026-12-02 02:13:55 | INFO | [P3T2 | KMEANS | SWEEP] Features: ['hour_sin', 'hour_cos', 'traffic_volume', 'weather_severity', 'is_weekend'] | Rows: 48187 | Dropped Non-Finite: 0 | Scaler: StandardScaler
+2026-12-02 02:14:03 | INFO | [P3T2 | KMEANS | k=3] inertia=133713.35 | silhouette=0.3286 | n_iter=18 | sizes={0: 13695, 1: 18423, 2: 16069}
+2026-12-02 02:14:08 | INFO | [P3T2 | KMEANS | k=4] inertia=115120.88 | silhouette=0.2907 | n_iter=10 | sizes={0: 13112, 1: 10971, 2: 10406, 3: 13698}
+2026-12-02 02:14:14 | INFO | [P3T2 | KMEANS | k=5] inertia=98064.09 | silhouette=0.3216 | n_iter=13 | sizes={0: 10920, 1: 10535, 2: 13032, 3: 7069, 4: 6631}
+2026-12-02 02:14:18 | INFO | [P3T2 | KMEANS | k=6] inertia=85633.56 | silhouette=0.3305 | n_iter=14 | sizes={0: 9381, 1: 11413, 2: 6610, 3: 6352, 4: 9500, 5: 4931}
+2026-12-02 02:14:18 | INFO | [P3T2 | KMEANS | SWEEP_DONE] Highest Silhouette k=6 | Sweep Table Logged
+2026-12-02 02:20:20 | INFO | === [P3T2 | KMEANS | CELL 4] Fitting Final Single Model (k=5), Profiling & Visualizations ===
+2026-12-02 02:20:20 | INFO | [P3T2 | KMEANS | FINAL_k=5] inertia=98064.09 | n_iter=13
+2026-12-02 02:20:20 | INFO | [P3T2 | KMEANS | CLUSTER 0] n=10920 (22.66%) | hour=16.75 (med 17.0) | vol=4759.6 (med 4955.0) | weather_sev=0.581 | weekend=0.0% | top_weather=Clouds | high_risk=19.20%
+2026-12-02 02:20:20 | INFO | [P3T2 | KMEANS | CLUSTER 1] n=10535 (21.86%) | hour=9.15 (med 9.0) | vol=5122.7 (med 5078.0) | weather_sev=0.762 | weekend=0.0% | top_weather=Clouds | high_risk=39.08%
+2026-12-02 02:20:20 | INFO | [P3T2 | KMEANS | CLUSTER 2] n=13032 (27.04%) | hour=8.76 (med 4.0) | vol=1220.8 (med 842.0) | weather_sev=0.710 | weekend=0.0% | top_weather=Clear | high_risk=0.11%
+2026-12-02 02:20:20 | INFO | [P3T2 | KMEANS | CLUSTER 3] n=7069 (14.67%) | hour=14.85 (med 15.0) | vol=3864.1 (med 3972.0) | weather_sev=0.578 | weekend=100.0% | top_weather=Clouds | high_risk=18.63%
+2026-12-02 02:20:20 | INFO | [P3T2 | KMEANS | CLUSTER 4] n=6631 (13.76%) | hour=7.65 (med 5.0) | vol=1191.9 (med 982.0) | weather_sev=0.712 | weekend=100.0% | top_weather=Clear | high_risk=0.24%
+2026-12-02 02:22:06 | INFO | === [P3T2 | KMEANS | CELL 5] Full Cluster Profile Table & Clear Regime Visuals Started ===
+2026-12-02 02:22:06 | INFO | [P3T2 | KMEANS | PROFILE_C0] rows=10920 (22.66%) | mean_hr=16.75 (med 17.0) | mean_vol=4759.6 (med 4955.0) | sev=0.581 | wknd=0.0% | top_weather=Clouds | high_risk=19.20%
+2026-12-02 02:22:06 | INFO | [P3T2 | KMEANS | PROFILE_C1] rows=10535 (21.86%) | mean_hr=9.15 (med 9.0) | mean_vol=5122.7 (med 5078.0) | sev=0.762 | wknd=0.0% | top_weather=Clouds | high_risk=39.08%
+2026-12-02 02:22:06 | INFO | [P3T2 | KMEANS | PROFILE_C2] rows=13032 (27.04%) | mean_hr=8.76 (med 4.0) | mean_vol=1220.8 (med 842.0) | sev=0.710 | wknd=0.0% | top_weather=Clear | high_risk=0.11%
+2026-12-02 02:22:06 | INFO | [P3T2 | KMEANS | PROFILE_C3] rows=7069 (14.67%) | mean_hr=14.85 (med 15.0) | mean_vol=3864.1 (med 3972.0) | sev=0.578 | wknd=100.0% | top_weather=Clouds | high_risk=18.63%
+2026-12-02 02:22:06 | INFO | [P3T2 | KMEANS | PROFILE_C4] rows=6631 (13.76%) | mean_hr=7.65 (med 5.0) | mean_vol=1191.9 (med 982.0) | sev=0.712 | wknd=100.0% | top_weather=Clear | high_risk=0.24%
+2026-12-02 02:26:15 | INFO | === [P3T2 | KMEANS | CELL 6] Adjusted Run Started: Drop is_weekend, k=4 ===
+2026-12-02 02:26:19 | INFO | [P3T2 | KMEANS | ADJ_k4_NO_WKND] features=['hour_sin', 'hour_cos', 'traffic_volume', 'weather_severity'] | rows=48187 (dropped=0) | inertia=77365.17 | silhouette=0.3407 | n_iter=21
+2026-12-02 02:26:20 | INFO | [P3T2 | KMEANS | ADJ_C0] rows=13208 (27.41%) | mean_hr=17.44 (med 17.0) | mean_vol=4402.2 (med 4396.0) | sev=0.380 | wknd_posthoc=28.4% | top_weather=Clouds | high_risk=11.53%
+2026-12-02 02:26:20 | INFO | [P3T2 | KMEANS | ADJ_C1] rows=15245 (31.64%) | mean_hr=7.14 (med 4.0) | mean_vol=1028.9 (med 775.0) | sev=0.480 | wknd_posthoc=32.7% | top_weather=Clear | high_risk=0.01%
+2026-12-02 02:26:20 | INFO | [P3T2 | KMEANS | ADJ_C2] rows=13600 (28.22%) | mean_hr=9.72 (med 10.0) | mean_vol=4798.7 (med 4875.0) | sev=0.540 | wknd_posthoc=23.2% | top_weather=Clouds | high_risk=26.88%
+2026-12-02 02:26:20 | INFO | [P3T2 | KMEANS | ADJ_C3] rows=6134 (12.73%) | mean_hr=12.71 (med 13.0) | mean_vol=2930.9 (med 2880.0) | sev=2.100 | wknd_posthoc=29.4% | top_weather=Snow | high_risk=38.82%
+2026-12-02 02:29:05 | INFO | === [P3T2 | KMEANS | CELL 7] Adjustment #2 Started: Use congestion_4tier Instead of traffic_volume (k=4) ===
+2026-12-02 02:30:13 | INFO | === [P3T2 | KMEANS | CELL 7 FIXED] Adjustment #2: congestion_4tier + k=4 ===
+2026-12-02 02:30:19 | INFO | [P3T2 | KMEANS | ADJ2_CONG4_k4] rows=36140 (dropped=12047) | inertia=59488.02 | silhouette=0.3300 | n_iter=10
+2026-12-02 02:30:19 | INFO | [P3T2 | KMEANS | ADJ2_C0] rows=9734 (26.93%) | mean_hr=19.76 (med 21.0) | cong4=1.15 | vol_posthoc=2624.2 | sev=0.590 | top_weather=Clouds | high_risk=3.05%
+2026-12-02 02:30:19 | INFO | [P3T2 | KMEANS | ADJ2_C1] rows=5619 (15.55%) | mean_hr=12.47 (med 12.0) | cong4=2.25 | vol_posthoc=4618.3 | sev=1.840 | top_weather=Rain | high_risk=83.77%
+2026-12-02 02:30:19 | INFO | [P3T2 | KMEANS | ADJ2_C2] rows=10177 (28.16%) | mean_hr=14.89 (med 15.0) | cong4=2.56 | vol_posthoc=5117.8 | sev=0.260 | top_weather=Clouds | high_risk=6.00%
+2026-12-02 02:30:19 | INFO | [P3T2 | KMEANS | ADJ2_C3] rows=10610 (29.36%) | mean_hr=8.01 (med 8.0) | cong4=2.11 | vol_posthoc=4374.7 | sev=0.480 | top_weather=Clouds | high_risk=18.34%
+2026-12-02 11:01:52 | INFO | === Task 2 (P3T2) Shared Log Initialized | Destination: C:\Users\ASUS\NUS Notebooks\M33_CapstoneProject\logs\P3T2.log ===
+2026-12-02 11:01:53 | INFO | [P3T2 | DATA_LOAD] Source: C:\Users\ASUS\Desktop\ML-AI\Module33_CapstoneProject\Instructions&Data\Traffic_Volume_HighRisk_Q1Q2.csv | Shape: (48187, 43)
+2026-12-02 11:01:53 | INFO | [P3T2 | DATA_LOAD] Columns (43): ['holiday', 'rain_1h', 'snow_1h', 'clouds_all', 'weather_main', 'weather_description', 'date_time', 'traffic_volume', 'hour', 'day_of_week', 'is_weekend', 'hour_sin', 'hour_cos', 'dow_sin', 'dow_cos', 'temp_c', 'is_freezing', 'has_rain', 'has_snow', 'has_precipitation', 'is_adverse_weather', 'weather_clear', 'weather_clouds', 'weather_drizzle', 'weather_fog', 'weather_haze', 'weather_mist', 'weather_rain', 'weather_smoke', 'weather_snow', 'weather_squall', 'weather_thunderstorm', 'weather_desc_freq', 'temp_c_z', 'clouds_all_z', 'temp_c_01', 'clouds_all_01', 'traffic_volume_01', 'rain_1h_log1p_01', 'snow_1h_log1p_01', 'congestion_4tier', 'congestion_category', 'high_risk']
+2026-12-02 11:01:53 | INFO | === [P3T2 | KMEANS | CELL 2] Dataset Shape & Feature Readiness Check Started ===
+2026-12-02 11:01:53 | INFO | [P3T2 | KMEANS] Raw Shape: (48187, 43) | Exact Duplicate Rows: 0 | Duplicate Timestamp Rows: 7612
+2026-12-02 11:01:53 | INFO | [P3T2 | KMEANS] Columns with Missing Values: {'holiday': 48126}
+2026-12-02 11:01:53 | INFO | [P3T2 | KMEANS] Clustering Feature Matrix Shape: (48187, 5) | Features: ['hour', 'hour_sin', 'hour_cos', 'traffic_volume', 'weather_severity'] | Dropped Non-Finite Rows: 0
+2026-12-02 11:01:53 | INFO | [P3T2 | KMEANS | STATS] hour               -> min=0.0000 | mean=11.3977 | median=11.0000 | std=6.9404 | max=23.0000
+2026-12-02 11:01:53 | INFO | [P3T2 | KMEANS | STATS] hour_sin           -> min=-1.0000 | mean=0.0144 | median=0.0000 | std=0.7084 | max=1.0000
+2026-12-02 11:01:53 | INFO | [P3T2 | KMEANS | STATS] hour_cos           -> min=-1.0000 | mean=0.0067 | median=0.0000 | std=0.7056 | max=1.0000
+2026-12-02 11:01:53 | INFO | [P3T2 | KMEANS | STATS] traffic_volume     -> min=0.0000 | mean=3259.6181 | median=3379.0000 | std=1986.9545 | max=7280.0000
+2026-12-02 11:01:53 | INFO | [P3T2 | KMEANS | STATS] weather_severity   -> min=0.0000 | mean=0.6731 | median=0.2500 | std=0.7396 | max=3.6733
+2026-12-02 11:01:53 | INFO | === [P3T2 | KMEANS | CELL 3] k=3..6 Sweep (Elbow Inertia & Silhouette) Started ===
+2026-12-02 11:01:53 | INFO | [P3T2 | KMEANS | SWEEP] Features: ['hour_sin', 'hour_cos', 'traffic_volume', 'weather_severity', 'is_weekend'] | Rows: 48187 | Dropped Non-Finite: 0 | Scaler: StandardScaler
+2026-12-02 11:02:01 | INFO | [P3T2 | KMEANS | k=3] inertia=133713.35 | silhouette=0.3286 | n_iter=18 | sizes={0: 13695, 1: 18423, 2: 16069}
+2026-12-02 11:02:06 | INFO | [P3T2 | KMEANS | k=4] inertia=115120.88 | silhouette=0.2907 | n_iter=10 | sizes={0: 13112, 1: 10971, 2: 10406, 3: 13698}
+2026-12-02 11:02:11 | INFO | [P3T2 | KMEANS | k=5] inertia=98064.09 | silhouette=0.3216 | n_iter=13 | sizes={0: 10920, 1: 10535, 2: 13032, 3: 7069, 4: 6631}
+2026-12-02 11:02:16 | INFO | [P3T2 | KMEANS | k=6] inertia=85633.56 | silhouette=0.3305 | n_iter=14 | sizes={0: 9381, 1: 11413, 2: 6610, 3: 6352, 4: 9500, 5: 4931}
+2026-12-02 11:02:16 | INFO | [P3T2 | KMEANS | SWEEP_DONE] Highest Silhouette k=6 | Sweep Table Logged
+2026-12-02 11:02:17 | INFO | === [P3T2 | KMEANS | CELL 4] Fitting Final Single Model (k=5), Profiling & Visualizations ===
+2026-12-02 11:02:17 | INFO | [P3T2 | KMEANS | FINAL_k=5] inertia=98064.09 | n_iter=13
+2026-12-02 11:02:17 | INFO | [P3T2 | KMEANS | CLUSTER 0] n=10920 (22.66%) | hour=16.75 (med 17.0) | vol=4759.6 (med 4955.0) | weather_sev=0.581 | weekend=0.0% | top_weather=Clouds | high_risk=19.20%
+2026-12-02 11:02:17 | INFO | [P3T2 | KMEANS | CLUSTER 1] n=10535 (21.86%) | hour=9.15 (med 9.0) | vol=5122.7 (med 5078.0) | weather_sev=0.762 | weekend=0.0% | top_weather=Clouds | high_risk=39.08%
+2026-12-02 11:02:17 | INFO | [P3T2 | KMEANS | CLUSTER 2] n=13032 (27.04%) | hour=8.76 (med 4.0) | vol=1220.8 (med 842.0) | weather_sev=0.710 | weekend=0.0% | top_weather=Clear | high_risk=0.11%
+2026-12-02 11:02:17 | INFO | [P3T2 | KMEANS | CLUSTER 3] n=7069 (14.67%) | hour=14.85 (med 15.0) | vol=3864.1 (med 3972.0) | weather_sev=0.578 | weekend=100.0% | top_weather=Clouds | high_risk=18.63%
+2026-12-02 11:02:17 | INFO | [P3T2 | KMEANS | CLUSTER 4] n=6631 (13.76%) | hour=7.65 (med 5.0) | vol=1191.9 (med 982.0) | weather_sev=0.712 | weekend=100.0% | top_weather=Clear | high_risk=0.24%
+2026-12-02 11:02:19 | INFO | === [P3T2 | KMEANS | CELL 5] Full Cluster Profile Table & Clear Regime Visuals Started ===
+2026-12-02 11:02:19 | INFO | [P3T2 | KMEANS | PROFILE_C0] rows=10920 (22.66%) | mean_hr=16.75 (med 17.0) | mean_vol=4759.6 (med 4955.0) | sev=0.581 | wknd=0.0% | top_weather=Clouds | high_risk=19.20%
+2026-12-02 11:02:19 | INFO | [P3T2 | KMEANS | PROFILE_C1] rows=10535 (21.86%) | mean_hr=9.15 (med 9.0) | mean_vol=5122.7 (med 5078.0) | sev=0.762 | wknd=0.0% | top_weather=Clouds | high_risk=39.08%
+2026-12-02 11:02:19 | INFO | [P3T2 | KMEANS | PROFILE_C2] rows=13032 (27.04%) | mean_hr=8.76 (med 4.0) | mean_vol=1220.8 (med 842.0) | sev=0.710 | wknd=0.0% | top_weather=Clear | high_risk=0.11%
+2026-12-02 11:02:19 | INFO | [P3T2 | KMEANS | PROFILE_C3] rows=7069 (14.67%) | mean_hr=14.85 (med 15.0) | mean_vol=3864.1 (med 3972.0) | sev=0.578 | wknd=100.0% | top_weather=Clouds | high_risk=18.63%
+2026-12-02 11:02:19 | INFO | [P3T2 | KMEANS | PROFILE_C4] rows=6631 (13.76%) | mean_hr=7.65 (med 5.0) | mean_vol=1191.9 (med 982.0) | sev=0.712 | wknd=100.0% | top_weather=Clear | high_risk=0.24%
+2026-12-02 11:02:20 | INFO | === [P3T2 | KMEANS | CELL 6] Adjusted Run Started: Drop is_weekend, k=4 ===
+2026-12-02 11:02:25 | INFO | [P3T2 | KMEANS | ADJ_k4_NO_WKND] features=['hour_sin', 'hour_cos', 'traffic_volume', 'weather_severity'] | rows=48187 (dropped=0) | inertia=77365.17 | silhouette=0.3407 | n_iter=21
+2026-12-02 11:02:25 | INFO | [P3T2 | KMEANS | ADJ_C0] rows=13208 (27.41%) | mean_hr=17.44 (med 17.0) | mean_vol=4402.2 (med 4396.0) | sev=0.380 | wknd_posthoc=28.4% | top_weather=Clouds | high_risk=11.53%
+2026-12-02 11:02:25 | INFO | [P3T2 | KMEANS | ADJ_C1] rows=15245 (31.64%) | mean_hr=7.14 (med 4.0) | mean_vol=1028.9 (med 775.0) | sev=0.480 | wknd_posthoc=32.7% | top_weather=Clear | high_risk=0.01%
+2026-12-02 11:02:25 | INFO | [P3T2 | KMEANS | ADJ_C2] rows=13600 (28.22%) | mean_hr=9.72 (med 10.0) | mean_vol=4798.7 (med 4875.0) | sev=0.540 | wknd_posthoc=23.2% | top_weather=Clouds | high_risk=26.88%
+2026-12-02 11:02:25 | INFO | [P3T2 | KMEANS | ADJ_C3] rows=6134 (12.73%) | mean_hr=12.71 (med 13.0) | mean_vol=2930.9 (med 2880.0) | sev=2.100 | wknd_posthoc=29.4% | top_weather=Snow | high_risk=38.82%
+2026-12-02 11:02:26 | INFO | === [P3T2 | KMEANS | CELL 7 FIXED] Adjustment #2: congestion_4tier + k=4 ===
+2026-12-02 11:02:31 | INFO | [P3T2 | KMEANS | ADJ2_CONG4_k4] rows=36140 (dropped=12047) | inertia=59488.02 | silhouette=0.3300 | n_iter=10
+2026-12-02 11:02:31 | INFO | [P3T2 | KMEANS | ADJ2_C0] rows=9734 (26.93%) | mean_hr=19.76 (med 21.0) | cong4=1.15 | vol_posthoc=2624.2 | sev=0.590 | top_weather=Clouds | high_risk=3.05%
+2026-12-02 11:02:31 | INFO | [P3T2 | KMEANS | ADJ2_C1] rows=5619 (15.55%) | mean_hr=12.47 (med 12.0) | cong4=2.25 | vol_posthoc=4618.3 | sev=1.840 | top_weather=Rain | high_risk=83.77%
+2026-12-02 11:02:31 | INFO | [P3T2 | KMEANS | ADJ2_C2] rows=10177 (28.16%) | mean_hr=14.89 (med 15.0) | cong4=2.56 | vol_posthoc=5117.8 | sev=0.260 | top_weather=Clouds | high_risk=6.00%
+2026-12-02 11:02:31 | INFO | [P3T2 | KMEANS | ADJ2_C3] rows=10610 (29.36%) | mean_hr=8.01 (med 8.0) | cong4=2.11 | vol_posthoc=4374.7 | sev=0.480 | top_weather=Clouds | high_risk=18.34%
+2026-12-02 11:02:32 | INFO | === [P3T2 | KMEANS | CELL 8] Comparing Model 1 (k=3) vs Model 3 (k=5) via Side-by-Side Dot Plots ===
+2026-12-02 11:02:41 | INFO | [P3T2 | KMEANS | M1_VS_M3] rows=48187 | M1(k=3): inertia=133713.35, sil=0.3286, n_iter=18 | M3(k=5): inertia=98064.09, sil=0.3216, n_iter=13
+2026-12-02 11:08:01 | INFO | === [P3T2 | KMEANS | CELL 9] Comparing Chronological Model 1 (k=5) vs Model 3 (k=4) via Dot Plots ===
+2026-12-02 11:08:10 | INFO | [P3T2 | KMEANS | CHRON_M1_VS_M3] rows=48187 | M1(k=5, w/ wknd): inertia=98064.09, sil=0.3216, n_iter=13 | M3(k=4, no wknd): inertia=77365.17, sil=0.3407, n_iter=21
+2026-12-02 11:12:10 | INFO | === [P3T2 | KMEANS | CELL 10] Plotting Model 5 (k=3) -> Model 3 (k=4) -> Model 1 (k=5) ===
+2026-12-02 11:12:23 | INFO | [P3T2 | KMEANS | M5_M3_M1] rows=48187 | M5(k=3,no wknd): sil=0.3343, inertia=93942.75 | M3(k=4,no wknd): sil=0.3407, inertia=77365.17 | M1(k=5,w/wknd): sil=0.3216, inertia=98064.09
+2026-12-02 11:15:38 | INFO | === [P3T2 | KMEANS | CELL 11] Weather vs. Traffic Volume Dots: Model 5 (k=3) -> Model 3 (k=4) -> Model 1 (k=5) ===
+2026-12-02 11:15:51 | INFO | [P3T2 | KMEANS | WTHR_VOL_M5_M3_M1] rows=48187 | M5(k=3): sil=0.3343, inertia=93942.75 | M3(k=4): sil=0.3407, inertia=77365.17 | M1(k=5): sil=0.3216, inertia=98064.09
+2026-12-02 11:19:12 | INFO | === [P3T2 | KMEANS | CELL 12] Feature-vs-Feature Heatmaps: Model 5 (k=3) -> Model 3 (k=4) -> Model 1 (k=5) ===
+2026-12-02 11:19:14 | INFO | [P3T2 | KMEANS | FEAT_HEATMAPS] M5(k=3): hour_cos vs traffic_volume (r=-0.217) | M3(k=4): hour_cos vs traffic_volume (r=-0.264) | M1(k=5): hour_sin vs hour_cos (r=-0.307)
+2026-12-02 11:20:38 | INFO | === [P3T2 | KMEANS | CELL 13] Clean Feature Heatmaps: Model 5 (k=3) -> Model 3 (k=4) -> Model 1 (k=5) ===
+2026-12-02 11:20:39 | INFO | [P3T2 | KMEANS | FEAT_HEATMAPS_CLEAN] M5(k=3): hour_cos vs traffic_volume (r=-0.217) | M3(k=4): hour_cos vs traffic_volume (r=-0.264) | M1(k=5): hour_sin vs hour_cos (r=-0.307)
+2026-12-02 12:20:50 | INFO | === [P3T2 | ARM | CELL 1] Libraries & Logging Initialized (log_file=C:\Users\ASUS\NUS Notebooks\M33_CapstoneProject\logs\P3T2.log) ===
+2026-12-02 12:20:50 | INFO | [P3T2 | ARM | CELL 1] Loaded dataset from 'C:\Users\ASUS\NUS Notebooks\M33_CapstoneProject\capstone_part2\data\Traffic_Volume_MLTraining_Ready.csv' | shape=(48187, 41) | columns=['holiday', 'rain_1h', 'snow_1h', 'clouds_all', 'weather_main', 'weather_description', 'date_time', 'traffic_volume', 'hour', 'day_of_week', 'is_weekend', 'hour_sin', 'hour_cos', 'dow_sin', 'dow_cos', 'temp_c', 'is_freezing', 'has_rain', 'has_snow', 'has_precipitation', 'is_adverse_weather', 'weather_clear', 'weather_clouds', 'weather_drizzle', 'weather_fog', 'weather_haze', 'weather_mist', 'weather_rain', 'weather_smoke', 'weather_snow', 'weather_squall', 'weather_thunderstorm', 'weather_desc_freq', 'temp_c_z', 'clouds_all_z', 'temp_c_01', 'clouds_all_01', 'traffic_volume_01', 'rain_1h_log1p_01', 'snow_1h_log1p_01', 'congestion_4tier']
+2026-12-02 12:29:34 | INFO | === [P3T2 | ARM | CELL 2] Starting Discretization & Boolean Encoding | input_shape=(48187, 41) ===
+2026-12-02 12:29:34 | INFO | [P3T2 | ARM | CELL 2] Discretized time of day using 'hour' -> {'TimeOfDay=Overnight_00_05': 12281, 'TimeOfDay=Midday_10_15': 11786, 'TimeOfDay=AM_Peak_06_09': 8264, 'TimeOfDay=Evening_20_23': 7995, 'TimeOfDay=PM_Peak_16_19': 7861}
+2026-12-02 12:29:34 | INFO | [P3T2 | ARM | CELL 2] Discretized weekday type from 'is_weekend' -> {'DayType=Weekday': 34487, 'DayType=Weekend': 13700}
+2026-12-02 12:29:34 | INFO | [P3T2 | ARM | CELL 2] Encoded weather labels from 'weather_main' -> {'Weather=Clouds': 15158, 'Weather=Clear': 13384, 'Weather=Mist': 5949, 'Weather=Rain': 5672, 'Weather=Snow': 2875, 'Weather=Drizzle': 1820, 'Weather=Haze': 1360, 'Weather=Thunderstorm': 1033, 'Weather=Fog': 912, 'Weather=Smoke': 20, 'Weather=Squall': 4}
+2026-12-02 12:29:34 | INFO | [P3T2 | ARM | CELL 2] Used existing congestion column 'congestion_4tier' -> {'Congestion=Heavy': 12054, 'Congestion=Moderate': 12049, 'Congestion=Free-Flow': 12047, 'Congestion=Severe': 12037}
+2026-12-02 12:29:34 | INFO | [P3T2 | ARM | CELL 2] Filtered missing discrete values: 48187 -> 48187 rows (dropped 0)
+2026-12-02 12:29:34 | INFO | [P3T2 | ARM | CELL 2] Boolean ARM matrix ready: df_arm_bool.shape=(48187, 22) | all_bool=True
+2026-12-02 12:29:34 | INFO | [P3T2 | ARM | CELL 2] Item support summary: {'TimeOfDay=AM_Peak_06_09': 0.1715, 'TimeOfDay=Evening_20_23': 0.1659, 'TimeOfDay=Midday_10_15': 0.2446, 'TimeOfDay=Overnight_00_05': 0.2549, 'TimeOfDay=PM_Peak_16_19': 0.1631, 'DayType=Weekday': 0.7157, 'DayType=Weekend': 0.2843, 'Weather=Clear': 0.2778, 'Weather=Clouds': 0.3146, 'Weather=Drizzle': 0.0378, 'Weather=Fog': 0.0189, 'Weather=Haze': 0.0282, 'Weather=Mist': 0.1235, 'Weather=Rain': 0.1177, 'Weather=Smoke': 0.0004, 'Weather=Snow': 0.0597, 'Weather=Squall': 0.0001, 'Weather=Thunderstorm': 0.0214, 'Congestion=Free-Flow': 0.25, 'Congestion=Heavy': 0.2502, 'Congestion=Moderate': 0.25, 'Congestion=Severe': 0.2498}
+2026-12-02 12:50:29 | INFO | === [P3T2 | ARM | CELL 3 | MODEL 1] Starting Model_1_Apriori_AllWeather | algo=apriori | min_support=0.05 | min_confidence=0.5 | min_lift=1.2 | max_len=4 | weather_scope=All_11_Weather_Items | input_shape=(48187, 22) ===
+2026-12-02 12:50:29 | INFO | [P3T2 | ARM | CELL 3 | MODEL 1] Frequent itemsets mined: count=74
+2026-12-02 12:50:29 | INFO | [P3T2 | ARM | CELL 3 | MODEL 1] Model_1_Apriori_AllWeather complete | raw_rules=50 | filtered_congestion_rules(lift>=1.2)=14
+2026-12-02 12:58:37 | INFO | === [P3T2 | ARM | CELL 4 | MODEL 2] Starting Model_2_Apriori_Sup002 | algo=apriori | min_support=0.02 | min_confidence=0.5 | min_lift=1.2 | max_len=4 | weather_scope=All_11_Weather_Items | input_shape=(48187, 22) ===
+2026-12-02 12:58:37 | INFO | [P3T2 | ARM | CELL 4 | MODEL 2] Frequent itemsets mined: count=163
+2026-12-02 12:58:37 | INFO | [P3T2 | ARM | CELL 4 | MODEL 2] Model_2_Apriori_Sup002 complete | raw_rules=133 | filtered_congestion_rules(lift>=1.2)=44
+2026-12-02 13:02:38 | INFO | === [P3T2 | ARM | CELL 5 | MODEL 3] Starting Model_3_Apriori_Sup002_Conf070 | algo=apriori | min_support=0.02 | min_confidence=0.7 | min_lift=1.2 | max_len=4 | weather_scope=All_11_Weather_Items | input_shape=(48187, 22) ===
+2026-12-02 13:02:38 | INFO | [P3T2 | ARM | CELL 5 | MODEL 3] Reusing Model 2 frequent itemsets (min_support=0.02): count=163
+2026-12-02 13:02:38 | INFO | [P3T2 | ARM | CELL 5 | MODEL 3] Model_3_Apriori_Sup002_Conf070 complete | raw_rules=76 | filtered_congestion_rules(lift>=1.2)=24
+2026-12-02 13:27:28 | INFO | === [P3T2 | ARM | CELL 7 | MODEL 4] Starting Model_4_Apriori_Sup002_Hourly0_23 | algo=apriori | min_support=0.02 | min_confidence=0.5 | min_lift=1.2 | max_len=4 | time_scope=Ungrouped_Hour_0_23 | weather_scope=All_11_Weather_Items | input_shape=(48187, 41) ===
+2026-12-02 13:27:29 | INFO | [P3T2 | ARM | CELL 7 | MODEL 4] Frequent itemsets mined: count=154
+2026-12-02 13:27:29 | INFO | [P3T2 | ARM | CELL 7 | MODEL 4] Model_4_Apriori_Sup002_Hourly0_23 complete | raw_rules=126 | filtered_congestion_rules(lift>=1.2)=61
+2026-12-02 13:28:51 | INFO | === [P3T2 | ARM | CELL 8 | MODEL 5] Starting Model_5_Apriori_Sup002_Conf070_Hourly0_23 | algo=apriori | min_support=0.02 | min_confidence=0.7 | min_lift=1.2 | max_len=4 | time_scope=Ungrouped_Hour_0_23 | weather_scope=All_11_Weather_Items | input_shape=(48187, 41) ===
+2026-12-02 13:28:51 | INFO | [P3T2 | ARM | CELL 8 | MODEL 5] Reusing Model 4 frequent itemsets (min_support=0.02): count=154
+2026-12-02 13:28:51 | INFO | [P3T2 | ARM | CELL 8 | MODEL 5] Model_5_Apriori_Sup002_Conf070_Hourly0_23 complete | raw_rules=88 | filtered_congestion_rules(lift>=1.2)=35
+2026-12-02 13:35:08 | INFO | [P3T2 | ARM | CELL 9A | PREDICTOR_DEF] items=['DayType=Weekday', 'Hour=13', 'Weather=Thunderstorm'] | congestion=Heavy | source=Model 4 (Fallback | sup=0.02, conf=0.50, 0-23h) | fallback=True | matches=1
+2026-12-02 13:36:02 | INFO | [P3T2 | ARM | CELL 9A | PREDICTOR_DEF] items=['DayType=Weekend', 'Hour=22', 'Weather=Rain'] | congestion=Moderate | source=Model 5 (Primary | sup=0.02, conf=0.70, 0-23h) | fallback=False | matches=1
+2026-12-02 13:36:27 | INFO | [P3T2 | ARM | CELL 9A | PREDICTOR_DEF] items=['DayType=Weekday', 'Hour=17', 'Weather=Clear'] | congestion=Severe | source=Model 5 (Primary | sup=0.02, conf=0.70, 0-23h) | fallback=False | matches=1

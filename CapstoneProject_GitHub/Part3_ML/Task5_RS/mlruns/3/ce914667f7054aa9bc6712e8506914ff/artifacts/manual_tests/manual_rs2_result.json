@@ -1,0 +1,27 @@
+{
+  "target_datetime": "2029-02-20 22:00",
+  "day_name": "Tuesday",
+  "estimated_travel_time_min": 22.53,
+  "top3_weather_pct": [
+    {
+      "condition": "Clear",
+      "probability_pct": 60.66
+    },
+    {
+      "condition": "Mist / Haze",
+      "probability_pct": 17.7
+    },
+    {
+      "condition": "Clouds",
+      "probability_pct": 14.53
+    }
+  ],
+  "congestion_tiers_pct": {
+    "Free-Flow": 67.01,
+    "Moderate": 26.8,
+    "Heavy": 4.2,
+    "Severe": 2.0
+  },
+  "rs2_slot_score": 5.889,
+  "recommended_course_of_action": "Shift departure by +1h (to 23:00) \u2014 lowers RF travel time from 22.53 min to 19.06 min (RS2 score: 5.89 -> 2.87)."
+}

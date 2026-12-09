@@ -1,0 +1,39 @@
+{
+  "query_datetime": "2028-01-15 18:00",
+  "A_estimated_travel_time_min": 20.47,
+  "B_weather_top3": [
+    {
+      "label": "Clear",
+      "probability_pct": 64.99
+    },
+    {
+      "label": "Clouds",
+      "probability_pct": 31.48
+    },
+    {
+      "label": "Haze",
+      "probability_pct": 2.11
+    }
+  ],
+  "C_congestion_top3": [
+    {
+      "label": "Free-Flow",
+      "probability_pct": 46.14
+    },
+    {
+      "label": "Moderate",
+      "probability_pct": 29.38
+    },
+    {
+      "label": "Heavy",
+      "probability_pct": 19.57
+    }
+  ],
+  "D_recommended_action": "Go. It\u2019s a good window to travel.",
+  "decision_metadata": {
+    "decision_code": "GO",
+    "requested_friction_score": 0.1213,
+    "no_go_reason": "",
+    "recommended_alternative": null
+  }
+}

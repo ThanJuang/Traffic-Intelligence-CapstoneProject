@@ -1,0 +1,27 @@
+{
+  "target_datetime": "2028-02-15 02:30",
+  "day_name": "Tuesday",
+  "estimated_travel_time_min": 18.38,
+  "top3_weather_pct": [
+    {
+      "condition": "Clear",
+      "probability_pct": 53.39
+    },
+    {
+      "condition": "Mist / Haze",
+      "probability_pct": 20.98
+    },
+    {
+      "condition": "Clouds",
+      "probability_pct": 16.52
+    }
+  ],
+  "congestion_tiers_pct": {
+    "Free-Flow": 73.23,
+    "Moderate": 20.57,
+    "Heavy": 4.2,
+    "Severe": 2.0
+  },
+  "rs2_slot_score": 0.494,
+  "recommended_course_of_action": "Proceed at 02:30 \u2014 within delay budget (<= 28.0 min) and passes severe guardrail (<= 35.0 min)."
+}

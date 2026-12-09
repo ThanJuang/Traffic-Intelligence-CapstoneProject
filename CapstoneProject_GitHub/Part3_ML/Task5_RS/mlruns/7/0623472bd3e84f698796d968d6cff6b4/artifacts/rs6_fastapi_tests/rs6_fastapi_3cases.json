@@ -1,0 +1,220 @@
+[
+  {
+    "case_name": "Case 1",
+    "request_payload": {
+      "yyyy": 2028,
+      "mm": 10,
+      "dd": 3,
+      "hh": "20"
+    },
+    "http_status": 200,
+    "response": {
+      "engine_version": "RS6_standalone_clean_v1",
+      "query_datetime": "2028-10-03 20:00",
+      "day_of_week": "Tuesday (Weekday)",
+      "A_estimated_travel_time_min": 20.43,
+      "B_weather_top3": [
+        {
+          "label": "Clear",
+          "probability_pct": 73.1
+        },
+        {
+          "label": "Clouds",
+          "probability_pct": 25.45
+        },
+        {
+          "label": "Mist",
+          "probability_pct": 0.64
+        }
+      ],
+      "C_congestion_top3": [
+        {
+          "label": "Moderate",
+          "probability_pct": 33.35
+        },
+        {
+          "label": "Free-Flow",
+          "probability_pct": 30.59
+        },
+        {
+          "label": "Heavy",
+          "probability_pct": 27.05
+        }
+      ],
+      "D_recommended_action": "Go, it\u2019s a good time to travel with moderate traffic and clear weather.",
+      "decision_metadata": {
+        "decision_code": "GO",
+        "requested_friction_score": 0.1477,
+        "no_go_reason": "",
+        "recommended_alternative": null,
+        "go_tip_alternative": null,
+        "caution_hint_alternative": null
+      }
+    }
+  },
+  {
+    "case_name": "Case 2",
+    "request_payload": {
+      "yyyy": 2028,
+      "mm": 1,
+      "dd": 26,
+      "hh": "07"
+    },
+    "http_status": 200,
+    "response": {
+      "engine_version": "RS6_standalone_clean_v1",
+      "query_datetime": "2028-01-26 07:00",
+      "day_of_week": "Wednesday (Weekday)",
+      "A_estimated_travel_time_min": 26.94,
+      "B_weather_top3": [
+        {
+          "label": "Clear",
+          "probability_pct": 69.84
+        },
+        {
+          "label": "Clouds",
+          "probability_pct": 21.56
+        },
+        {
+          "label": "Haze",
+          "probability_pct": 4.56
+        }
+      ],
+      "C_congestion_top3": [
+        {
+          "label": "Severe",
+          "probability_pct": 69.67
+        },
+        {
+          "label": "Heavy",
+          "probability_pct": 30.31
+        },
+        {
+          "label": "Moderate",
+          "probability_pct": 0.01
+        }
+      ],
+      "D_recommended_action": "Go with caution due to severe traffic (clear weather is favorable); allow extra travel time. Leaving 1 hour later at 0800 is faster at 19.9 min vs. 26.9 min now.",
+      "decision_metadata": {
+        "decision_code": "CAUTION",
+        "requested_friction_score": 0.3771,
+        "no_go_reason": "",
+        "recommended_alternative": null,
+        "go_tip_alternative": null,
+        "caution_hint_alternative": {
+          "datetime": "2028-01-26 08:00",
+          "day_name": "Wednesday",
+          "is_weekend": false,
+          "hour_str": "0800",
+          "offset_hours": 1,
+          "estimated_travel_time_min": 19.87,
+          "weather_top3": [
+            {
+              "label": "Clear",
+              "probability_pct": 59.36
+            },
+            {
+              "label": "Clouds",
+              "probability_pct": 30.13
+            },
+            {
+              "label": "Haze",
+              "probability_pct": 6.13
+            }
+          ],
+          "congestion_top3": [
+            {
+              "label": "Heavy",
+              "probability_pct": 68.66
+            },
+            {
+              "label": "Severe",
+              "probability_pct": 31.33
+            },
+            {
+              "label": "Moderate",
+              "probability_pct": 0.01
+            }
+          ],
+          "weather_probs_full": {
+            "Clear": 0.5936351418495178,
+            "Clouds": 0.3013466000556946,
+            "Drizzle": 0.0015616214368492365,
+            "Fog": 0.0011089881882071495,
+            "Haze": 0.06128061190247536,
+            "Mist": 0.012010873295366764,
+            "Rain": 0.009163905866444111,
+            "Smoke": 4.818801244255155e-05,
+            "Snow": 0.017668401822447777,
+            "Squall": 0.00017635956464800984,
+            "Thunderstorm": 0.001999350730329752
+          },
+          "congestion_probs_full": {
+            "Free-Flow": 2.9364564397837967e-05,
+            "Heavy": 0.6866030097007751,
+            "Moderate": 8.506113226758316e-05,
+            "Severe": 0.3132826089859009
+          },
+          "friction_score": 0.2816,
+          "is_no_go": false,
+          "no_go_reason": "",
+          "severe_prob": 0.3132826089859009,
+          "high_cong_prob": 0.999885618686676
+        }
+      }
+    }
+  },
+  {
+    "case_name": "Case 3",
+    "request_payload": {
+      "yyyy": 2028,
+      "mm": 9,
+      "dd": 1,
+      "hh": "06"
+    },
+    "http_status": 200,
+    "response": {
+      "engine_version": "RS6_standalone_clean_v1",
+      "query_datetime": "2028-09-01 06:00",
+      "day_of_week": "Friday (Weekday)",
+      "A_estimated_travel_time_min": 20.38,
+      "B_weather_top3": [
+        {
+          "label": "Mist",
+          "probability_pct": 42.05
+        },
+        {
+          "label": "Clear",
+          "probability_pct": 34.59
+        },
+        {
+          "label": "Fog",
+          "probability_pct": 8.07
+        }
+      ],
+      "C_congestion_top3": [
+        {
+          "label": "Severe",
+          "probability_pct": 87.91
+        },
+        {
+          "label": "Heavy",
+          "probability_pct": 11.97
+        },
+        {
+          "label": "Moderate",
+          "probability_pct": 0.07
+        }
+      ],
+      "D_recommended_action": "Go with caution due to severe traffic and high chance of mist; allow extra travel time.",
+      "decision_metadata": {
+        "decision_code": "CAUTION",
+        "requested_friction_score": 0.3901,
+        "no_go_reason": "",
+        "recommended_alternative": null,
+        "go_tip_alternative": null,
+        "caution_hint_alternative": null
+      }
+    }
+  }
+]

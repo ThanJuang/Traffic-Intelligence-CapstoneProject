@@ -1,0 +1,44 @@
+{
+  "cong_weights": {
+    "Free-Flow": 0.0,
+    "Moderate": 0.35,
+    "Heavy": 0.75,
+    "Severe": 1.0
+  },
+  "weather_groups": {
+    "high_impact": {
+      "conditions": [
+        "heavy rain",
+        "heavy snow",
+        "squall",
+        "storm",
+        "thunderstorm"
+      ],
+      "weight": 0.9
+    },
+    "medium_impact": {
+      "conditions": [
+        "drizzle",
+        "rain",
+        "snow"
+      ],
+      "weight": 0.5
+    },
+    "low_visibility": {
+      "conditions": [
+        "fog",
+        "haze",
+        "mist",
+        "smoke"
+      ],
+      "weight": 0.25
+    },
+    "benign": {
+      "conditions": [
+        "clear",
+        "clouds"
+      ],
+      "weight": 0.05
+    }
+  }
+}

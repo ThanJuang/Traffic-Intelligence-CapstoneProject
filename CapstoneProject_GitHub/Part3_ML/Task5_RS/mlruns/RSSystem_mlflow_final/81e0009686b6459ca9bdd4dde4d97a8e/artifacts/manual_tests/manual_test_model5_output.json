@@ -1,0 +1,42 @@
+{
+  "query_datetime": "2028-10-06 19:00",
+  "day_of_week": "Friday (Weekday)",
+  "A_estimated_travel_time_min": 20.35,
+  "B_weather_top3": [
+    {
+      "label": "Clouds",
+      "probability_pct": 57.15
+    },
+    {
+      "label": "Clear",
+      "probability_pct": 38.79
+    },
+    {
+      "label": "Haze",
+      "probability_pct": 1.17
+    }
+  ],
+  "C_congestion_top3": [
+    {
+      "label": "Heavy",
+      "probability_pct": 34.11
+    },
+    {
+      "label": "Free-Flow",
+      "probability_pct": 30.95
+    },
+    {
+      "label": "Severe",
+      "probability_pct": 21.22
+    }
+  ],
+  "D_recommended_action": "Go, it\u2019s a good time to travel with heavy traffic and clouds weather.",
+  "decision_metadata": {
+    "decision_code": "GO",
+    "requested_friction_score": 0.1973,
+    "no_go_reason": "",
+    "recommended_alternative": null,
+    "go_tip_alternative": null,
+    "caution_hint_alternative": null
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "query_datetime": "2028-10-05 18:00",
+  "A_estimated_travel_time_min": 20.43,
+  "B_weather_top3": [
+    {
+      "label": "Clouds",
+      "probability_pct": 55.11
+    },
+    {
+      "label": "Clear",
+      "probability_pct": 40.34
+    },
+    {
+      "label": "Rain",
+      "probability_pct": 1.48
+    }
+  ],
+  "C_congestion_top3": [
+    {
+      "label": "Heavy",
+      "probability_pct": 66.57
+    },
+    {
+      "label": "Severe",
+      "probability_pct": 21.23
+    },
+    {
+      "label": "Moderate",
+      "probability_pct": 8.12
+    }
+  ],
+  "D_recommended_action": "Heavy traffic. Unsettled weather conditions. Go with caution and allow extra travel time.",
+  "decision_metadata": {
+    "decision_code": "CAUTION",
+    "requested_friction_score": 0.2609,
+    "no_go_reason": "",
+    "recommended_alternative": null
+  }
+}

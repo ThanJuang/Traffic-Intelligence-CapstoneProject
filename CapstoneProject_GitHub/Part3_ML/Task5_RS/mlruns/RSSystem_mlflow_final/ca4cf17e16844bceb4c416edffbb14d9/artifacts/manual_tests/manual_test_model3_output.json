@@ -1,0 +1,40 @@
+{
+  "query_datetime": "2028-03-01 06:00",
+  "A_estimated_travel_time_min": 27.0,
+  "B_weather_top3": [
+    {
+      "label": "Clear",
+      "probability_pct": 63.46
+    },
+    {
+      "label": "Clouds",
+      "probability_pct": 27.65
+    },
+    {
+      "label": "Haze",
+      "probability_pct": 3.65
+    }
+  ],
+  "C_congestion_top3": [
+    {
+      "label": "Severe",
+      "probability_pct": 83.34
+    },
+    {
+      "label": "Heavy",
+      "probability_pct": 16.55
+    },
+    {
+      "label": "Moderate",
+      "probability_pct": 0.06
+    }
+  ],
+  "D_recommended_action": "Severe traffic. Clear weather conditions. Go with caution and allow extra travel time.",
+  "decision_metadata": {
+    "decision_code": "CAUTION",
+    "requested_friction_score": 0.3921,
+    "no_go_reason": "",
+    "recommended_alternative": null,
+    "go_tip_alternative": null
+  }
+}

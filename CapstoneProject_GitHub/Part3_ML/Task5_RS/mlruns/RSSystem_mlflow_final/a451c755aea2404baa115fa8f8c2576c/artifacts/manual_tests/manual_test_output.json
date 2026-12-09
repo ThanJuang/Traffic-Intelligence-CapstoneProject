@@ -1,0 +1,39 @@
+{
+  "query_datetime": "2027-02-08 08:00",
+  "A_estimated_travel_time_min": 32.04,
+  "B_weather_top3": [
+    {
+      "label": "Clear",
+      "probability_pct": 82.98
+    },
+    {
+      "label": "Clouds",
+      "probability_pct": 14.11
+    },
+    {
+      "label": "Mist",
+      "probability_pct": 1.18
+    }
+  ],
+  "C_congestion_top3": [
+    {
+      "label": "Severe",
+      "probability_pct": 55.76
+    },
+    {
+      "label": "Heavy",
+      "probability_pct": 44.21
+    },
+    {
+      "label": "Moderate",
+      "probability_pct": 0.02
+    }
+  ],
+  "D_recommended_action": "Severe traffic. Unsettled weather conditions. Go with caution and allow extra travel time.",
+  "decision_metadata": {
+    "decision_code": "CAUTION",
+    "requested_friction_score": 0.4015,
+    "no_go_reason": "",
+    "recommended_alternative": null
+  }
+}
